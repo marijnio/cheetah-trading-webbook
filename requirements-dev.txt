@@ -1,0 +1,7 @@
+-r requirements-docs.txt
+pymupdf>=1.24
+ebooklib>=0.18
+beautifulsoup4>=4.12
+lxml>=5.0
+markdownify>=0.13
+mobi>=0.3.3

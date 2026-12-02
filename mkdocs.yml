@@ -1,0 +1,99 @@
+site_name: Unified Trading Playbook
+site_description: >-
+  A unified institutional trading framework synthesizing market structure,
+  volume analysis, relative strength, precision execution, quantitative risk
+  management, and trading psychology.
+site_url: https://marijnio.github.io/cheetah-trading-webbook/
+repo_url: https://github.com/marijnio/cheetah-trading-webbook
+repo_name: marijnio/cheetah-trading-webbook
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - "Part I: Market Structure & The Macro Cycle":
+      - "Ch 1: The Auction Process & Market-Generated Information": chapters/01-auction-process-mgi.md
+      - "Ch 2: The Four Stages & Wyckoff Cycles": chapters/02-four-stages-wyckoff-cycles.md
+      - "Ch 3: Reading Institutional Footprints (Volume & VSA)": chapters/03-institutional-footprints-volume-vsa.md
+  - "Part II: Identifying Market Leaders":
+      - "Ch 4: Fundamental & Technical Superperformance": chapters/04-fundamental-technical-superperformance.md
+      - "Ch 5: Sector Rotation & Relative Strength": chapters/05-sector-rotation-relative-strength.md
+  - "Part III: Precision Timing, VWAP & Order Flow":
+      - "Ch 6: Anchored VWAP & MIDAS": chapters/06-anchored-vwap-midas.md
+      - "Ch 7: High-Probability Entries (VCPs, Pocket Pivots & Springs)": chapters/07-high-probability-entries.md
+      - "Ch 8: Trading Both Sides (Stage 3 Tops & Stage 4 Shorting)": chapters/08-trading-both-sides.md
+  - "Part IV: The Quantitative Engine":
+      - "Ch 9: Expectancy, R-Multiples & Asymmetric Risk": chapters/09-expectancy-r-multiples-risk.md
+      - "Ch 10: Position Sizing, Pyramiding & Trade Management": chapters/10-position-sizing-pyramiding-management.md
+  - "Part V: The Probabilistic Mindset":
+      - "Ch 11: Thinking in Probabilities & Accepting Risk": chapters/11-probabilistic-mindset.md
+      - "Ch 12: The Unified Trading Playbook & Daily Routine": chapters/12-unified-playbook-daily-routine.md

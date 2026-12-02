@@ -1,0 +1,27 @@
+# Copyrighted source files and extracted content (CRITICAL: NEVER COMMIT)
+sources/
+extracted/
+briefs/
+
+# Defense-in-depth against accidental ebook/PDF commits
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# MkDocs build output
+site/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

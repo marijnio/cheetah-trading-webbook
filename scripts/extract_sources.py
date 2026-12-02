@@ -173,8 +173,9 @@ def fallback_meta(path: Path) -> BookMeta:
 
 def match_book_meta(path: Path) -> BookMeta:
     name_lower = path.name.lower()
+    name_norm = re.sub(r"[_\-]+", " ", name_lower)
     for meta in BOOK_CATALOG:
-        if any(token in name_lower for token in meta.match_tokens):
+        if any(token in name_lower or token in name_norm for token in meta.match_tokens):
             return meta
     return fallback_meta(path)
 

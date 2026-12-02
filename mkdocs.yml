@@ -43,11 +43,13 @@ theme:
     - search.highlight
     - search.share
     - content.code.copy
+    - content.tooltips
 
 plugins:
   - search
 
 markdown_extensions:
+  - abbr
   - admonition
   - attr_list
   - footnotes
@@ -61,6 +63,10 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.mark
   - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      auto_append:
+        - includes/abbreviations.md
+      check_paths: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -97,3 +103,4 @@ nav:
   - "Part V: The Probabilistic Mindset":
       - "Ch 11: Thinking in Probabilities & Accepting Risk": chapters/11-probabilistic-mindset.md
       - "Ch 12: The Unified Trading Playbook & Daily Routine": chapters/12-unified-playbook-daily-routine.md
+  - Glossary: glossary.md

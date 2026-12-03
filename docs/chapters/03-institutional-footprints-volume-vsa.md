@@ -139,7 +139,7 @@ Dormeier (*Investing with Volume Analysis*) adds two macro and multi-week trend 
 
 A **Simple Moving Average (SMA)** treats a quiet 500k-share day identically to a 5M-share earnings gap; a **Volume-Weighted Moving Average (VWMA)** pulls toward heavy-volume days. **VPCI** compares the 50-day VWMA against the 50-day SMA (**Volume-Price Confirmation**, `VPC`), scaled by the 10-day VWMA/SMA ratio (`VPR`) and 10-day/50-day volume ratio (`VM`), smoothed by `VPCIs`.
 
-- *Worked Example:* On a \$50 stock, if the 50-day VWMA is **\$50.00** vs. 50-day SMA **\$48.50** (`VPC = +\$1.50`), 10-day VWMA is **\$55.00** vs. 10-day SMA **\$50.00** (`VPR = 1.10`), and 10-day volume (1.5M) is double 50-day volume (750k, `VM = 2.0`), then `VPCI = 1.50 × 1.10 × 2.0 = +3.30`.
+- *Worked Example:* On a \$50 stock, if the 50-day VWMA is **\$50.00** vs. 50-day SMA **\$48.50** (`VPC = +$1.50`), 10-day VWMA is **\$55.00** vs. 10-day SMA **\$50.00** (`VPR = 1.10`), and 10-day volume (1.5M) is double 50-day volume (750k, `VM = 2.0`), then `VPCI = 1.50 × 1.10 × 2.0 = +3.30`.
 
 | Price Trend | VPCI Trend | Relationship | Psychology | Actionable Stock Rule |
 |---|---|---|---|---|

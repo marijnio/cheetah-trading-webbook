@@ -29,15 +29,7 @@ Stocks pausing in an uptrend shed sellers the same way. Early pullbacks draw **t
 
 #### The Stage 2 Gate and VCP Mechanics
 
-Every VCP candidate must pass Minervini's 8-point **Stage 2 Trend Template**:
-(1) price > 150-day (30-week) and 200-day (40-week) SMAs;
-(2) 150-day SMA > 200-day SMA;
-(3) 200-day SMA trending up $\ge 1$ month (ideally 4–5+);
-(4) 50-day (10-week) SMA > 150- and 200-day SMAs;
-(5) price > 50-day SMA;
-(6) price $\ge 25\%$–$30\%$ above its 52-week low;
-(7) price within 25% of its 52-week high; and
-(8) Relative Strength (RS) rating $\ge 70$ (ideally 80s–90s) with the RS line rising 6–13+ weeks.
+Every VCP candidate must clear Minervini's eight-point **Stage 2 Trend Template** (price above rising 50-, 150-, and 200-day SMAs, at least 25%–30% off the 52-week low, within 25% of the 52-week high, and rising RS $\ge 70$—ideally 80s–90s; see [Chapter 2](02-four-stages-wyckoff-cycles.md#framework-synthesis) for the full checklist).
 
 Stocks below a falling 200-day SMA turn into **"serial gappers"**—Stage 4 losers prone to overnight plunges. Inside Stage 2, qualify a VCP by five rules:
 

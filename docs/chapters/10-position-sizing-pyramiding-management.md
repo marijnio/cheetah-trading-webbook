@@ -85,10 +85,10 @@ Like a boxer following a landed jab with a right cross (O'Neil), build positions
 - **Minervini's Scale-In Cheats & "Add and Reduce":** Scale across deep **Cup Completion Cheat (`3-C`)** shelves (`2% + 2% + 1%` cadence), or use **Add and Reduce** post-breakout to double shares without increasing net dollar risk.
 
 !!! example "On the Chart: Progressive Exposure & Risk-Neutral Pyramiding ('Add and Reduce')"
-    On a **\$20,000** account (`\$200` full `$1R$`):
+    On a **\$20,000** account (**\$200** full $1R$):
 
     1. **Pilot Buy (`0.5%` risk):** **VOLT** breaks a VCP pivot at **\$50.00**. Buy **40 shares** (\$2,000 = `10%` weight), stop at **\$47.50** (\$2.50/sh = **\$100** risk).
-    2. **Add and Reduce:** VOLT pauses and clears a secondary pivot at **\$52.50** (within `5%`). Add **40 shares at \$52.50** (`80 shares` total, `\$4,100` = `20.5%` weight, `\$51.25` avg) and **raise the stop on all 80 shares to \$50.00**:
+    2. **Add and Reduce:** VOLT pauses and clears a secondary pivot at **\$52.50** (within `5%`). Add **40 shares at \$52.50** (`80 shares` total, **\$4,100** = `20.5%` weight, **\$51.25** avg) and **raise the stop on all 80 shares to \$50.00**:
        - *Lot 1 (40 sh @ \$50.00):* Stop at \$50.00 = **\$0 risk**.
        - *Lot 2 (40 sh @ \$52.50):* Stop at \$50.00 = **\$100 risk**.
        - *Result:* You **doubled share size** with net risk **flat at \$100 (`0.5%`)**. Adding at **\$55.00** with a **\$52.50** stop turns the entire 80-share stake into a **zero-risk Free Roll**.
@@ -167,14 +167,14 @@ stateDiagram-v2
 !!! example "On the Chart: Base 1–2 Leader Trail vs. Base 4 Sell-Half / Climax Exit"
     Manage the same leader, **SOLR**, by its cycle stage:
 
-    1. **Base 1 Breakout (8-Week Hold):** Buy **100 shares at \$50.00** (\$46.50 stop, `1R = \$3.50`). In **2.5 weeks**, SOLR jumps `+22%` to **\$61.00**, flashing **David Ryan's MVP Indicator** (`12/15` up days, `+30%` vol). Under O'Neil's **Eight-Week Hold Rule**, hold **100% (100 shares)**, move stop to **\$50.00**, sit through a Week-5 pullback to the 50-DMA (\$55.00), anchor a **Handoff AVWAP**, and exit at **\$85.00** (`+10R`) on a weekly close below the 50-DMA.
-    2. **Base 4 Run (Sell-Half & Climax):** Fourteen months later, P/E has doubled (`20×` → `44×`) and SOLR breaks a loose **4th base** at **\$100.00** (\$93.00 stop, `1R = \$7.00`). At **\$121.00** (`+21%`, `3R`), **sell 50 shares** (+\$1,050) and set a **\$110.00 Back Stop**. Two weeks later, SOLR surges **8 of 10 days**, gaps **\$132 → \$138** (**Exhaustion Gap**) on record volume, and stalls (**Railroad Tracks**). Sell the final **50 shares at \$137.00** (+\$1,850) before a `45%` Stage 3 collapse.
+    1. **Base 1 Breakout (8-Week Hold):** Buy **100 shares at \$50.00** (\$46.50 stop, **$1R$ = \$3.50**). In **2.5 weeks**, SOLR jumps `+22%` to **\$61.00**, flashing **David Ryan's MVP Indicator** (`12/15` up days, `+30%` vol). Under O'Neil's **Eight-Week Hold Rule**, hold **100% (100 shares)**, move stop to **\$50.00**, sit through a Week-5 pullback to the 50-DMA (\$55.00), anchor a **Handoff AVWAP**, and exit at **\$85.00** (`+10R`) on a weekly close below the 50-DMA.
+    2. **Base 4 Run (Sell-Half & Climax):** Fourteen months later, P/E has doubled (`20×` → `44×`) and SOLR breaks a loose **4th base** at **\$100.00** (\$93.00 stop, **$1R$ = \$7.00**). At **\$121.00** (`+21%`, `3R`), **sell 50 shares** (+\$1,050) and set a **\$110.00 Back Stop**. Two weeks later, SOLR surges **8 of 10 days**, gaps **\$132 → \$138** (**Exhaustion Gap**) on record volume, and stalls (**Railroad Tracks**). Sell the final **50 shares at \$137.00** (+\$1,850) before a `45%` Stage 3 collapse.
 
 ---
 
 ## Practical Rules & Checklists
 
-- [ ] **Dual-Constrain Every Entry:** Divide `$1R$` (`0.5%` pilot to `1.25%–2.0%` full risk) by `(Entry − Stop)` and cap cost at **`≤25%` of equity** across `4–8` stocks.
+- [ ] **Dual-Constrain Every Entry:** Divide $1R$ (`0.5%` pilot to `1.25%–2.0%` full risk) by `(Entry − Stop)` and cap cost at **`≤25%` of equity** across `4–8` stocks.
 - [ ] **Enforce Hard Stop Ceilings:** Use structural stops (`≥1× ATR` room) capped at **`≤8%` (O'Neil) / `≤10%` (Minervini)** (`3%–4%` in bear markets).
 - [ ] **Throttle Progressively:** Start out of cash with `1/4`–`1/2` **Pilot Buys**; scale to full size only on traction, and halve size during drawdowns.
 - [ ] **Pyramid Risk-Neutrally:** Add smaller tranches `+2%–3%` (never `>5%`) past the pivot, raising stops (**Add and Reduce**) so net risk stays flat or free-rolled.
@@ -187,7 +187,7 @@ stateDiagram-v2
 
 ## Common Pitfalls
 
-1. **Confusing a Dollar Stop with Sizing:** Fixing a \$500 loss without scaling shares to chart structure creates erratic risk. *Fix:* Divide `$1R$` by stop distance and cap weight at `25%`.
+1. **Confusing a Dollar Stop with Sizing:** Fixing a \$500 loss without scaling shares to chart structure creates erratic risk. *Fix:* Divide $1R$ by stop distance and cap weight at `25%`.
 2. **Equal-Dollar Sizing Across Volatility Regimes:** Putting \$5,000 into both a `1.5%`-ATR utility and a `6%`-ATR chip stock lets one name dominate P&L. *Fix:* Check `0.5%–1.0%` **Percent Volatility (ATR)**.
 3. **"Reverse Position Sizing" on Base 1–2 Leaders:** Trimming shares too early yields full losses and stub-sized wins. *Fix:* Hold `100%` on early leaders; save trims for Base 3+ or climax surges.
 4. **Premature Breakeven Stops:** Raising stops at `+3%` shakes you out of the `40%–60%` of leaders that retest pivots. *Fix:* Wait for **`+2R–3R`**.
@@ -209,4 +209,4 @@ stateDiagram-v2
 
 - Map Stage 2/3 structure in [Chapter 2](02-four-stages-wyckoff-cycles.md#framework-synthesis) and short rules in [Chapter 8](08-trading-both-sides.md#framework-synthesis).
 - Master AVWAP Handoffs in [Chapter 6](06-anchored-vwap-midas.md#framework-synthesis) and triggers in [Chapter 7](07-high-probability-entries.md#framework-synthesis).
-- Connect `$1R$` expectancy in [Chapter 9](09-expectancy-r-multiples-risk.md#framework-synthesis) to [Chapter 11](11-probabilistic-mindset.md#framework-synthesis), [Chapter 12](12-unified-playbook-daily-routine.md#practical-rules-checklists), and the [Plain-English Glossary](../glossary.md).
+- Connect $1R$ expectancy in [Chapter 9](09-expectancy-r-multiples-risk.md#framework-synthesis) to [Chapter 11](11-probabilistic-mindset.md#framework-synthesis), [Chapter 12](12-unified-playbook-daily-routine.md#practical-rules-checklists), and the [Plain-English Glossary](../glossary.md).

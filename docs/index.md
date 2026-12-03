@@ -1,61 +1,61 @@
 # Unified Trading Playbook
 
-*An institutional-grade synthesis of auction market theory, Wyckoff market structure, volume analysis, CAN SLIM/SEPA leadership selection, Anchored VWAP execution, quantitative risk management, and probabilistic psychology.*
+*A practical, retail-friendly synthesis of 14 foundational trading books—built into one cohesive operating system for momentum and swing trading stocks.*
 
 ---
 
-## Architecture of the System
+## Why This Playbook Exists
 
-Financial markets are continuous two-way auctions driven by institutional liquidity seeking fair value or re-pricing into new regimes. Most trading literature isolates one slice of that process—fundamental catalysts, chart patterns, volume, moving averages, position sizing, or mindset—leaving practitioners with fragmented rules that conflict under live market pressure.
+Most trading books teach just one piece of the puzzle—chart patterns, volume, earnings growth, position sizing, or trading psychology. Left on your own, you're forced to guess how to connect them when real money is on the line.
 
-This web book unifies **14 foundational trading works** into one coherent, end-to-end operating system organized across five sequential pillars:
+This web book weaves **14 classic trading works** into one end-to-end stock-trading system organized around five sequential questions: **What regime are we in?** → **Which stocks lead?** → **Where do we enter and exit?** → **How many shares do we buy?** → **How do we execute calmly over hundreds of trades?**
 
 ```mermaid
 flowchart LR
-    P1["Part I<br/>Market Structure & Cycle"] --> P2["Part II<br/>Leadership Selection"]
+    P1["Part I<br/>Market Structure & Volume"] --> P2["Part II<br/>Stock Leadership"]
     P2 --> P3["Part III<br/>AVWAP & Execution"]
-    P3 --> P4["Part IV<br/>Quantitative Risk Engine"]
-    P4 --> P5["Part V<br/>Probabilistic Execution"]
-    P5 -.->|Post-Trade Feedback Loop| P1
+    P3 --> P4["Part IV<br/>Risk & Position Sizing"]
+    P4 --> P5["Part V<br/>Mindset & Daily Routine"]
+    P5 -.->|"Weekly & Monthly Review Loop"| P1
 ```
+
+!!! tip "How to Read This Book"
+    - **Plain-English First:** Every concept starts with a real-world analogy and a worked dollar-and-share stock example (`On the Chart`) before naming the technical term.
+    - **Hover Any Acronym:** Move your cursor over any underlined trading term (`VPOC`, `HVN`, `VCP`, `AVWAP`, `RS`, `ATR`) to see an instant plain-English definition, or browse the full [Plain-English Glossary](glossary.md).
+    - **Expandable Deep Dives:** Click **"Show the Math"** or **"Under the Hood"** drawers whenever you want the exact equations or intraday mechanics without cluttering the main reading flow.
 
 ---
 
 ## Reading Map
 
 ### Part I: Market Structure & The Macro Cycle
-Establish context before scanning a single ticker: understand why price moves, which stage the broad market and individual instruments occupy, and how institutional accumulation and distribution appear in volume.
+Understand why stock prices pause, break out, and reverse—before you scan a single ticker.
 
-- **[Chapter 1: The Auction Process & Market-Generated Information](chapters/01-auction-process-mgi.md)** — Price as an advertising mechanism, value areas, balance vs. imbalance, and institutional liquidity dynamics *(Dalton, Villahermosa)*.
-- **[Chapter 2: The Four Stages & Wyckoff Cycles](chapters/02-four-stages-wyckoff-cycles.md)** — Bridging Wyckoff Accumulation/Markup/Distribution/Markdown with Weinstein's 4-Stage Cycle and Minervini's Stage 2 Trend Template *(Weinstein, Weis, Villahermosa, Minervini)*.
-- **[Chapter 3: Reading Institutional Footprints (Volume & VSA)](chapters/03-institutional-footprints-volume-vsa.md)** — Effort vs. result, Volume Spread Analysis (climax bars, no demand, stopping volume), and volume-weighted trend confirmation *(Williams, Dormeier, Weis)*.
+- **[Chapter 1: The Auction Process & Market-Generated Information](chapters/01-auction-process-mgi.md)** — Why stocks spend 70%–80% of the time in sideways fair value, how to map high-traffic zones (`HVN`) and air pockets (`LVN`), and why passive institutional absorption moves markets *(Dalton, Villahermosa)*.
+- **[Chapter 2: The Four Stages & Wyckoff Cycles](chapters/02-four-stages-wyckoff-cycles.md)** — Unifying Wyckoff's Accumulation/Markup/Distribution/Markdown phases with Stan Weinstein's 4-Stage Cycle and Mark Minervini's Stage 2 Trend Template *(Weinstein, Weis, Villahermosa, Minervini)*.
+- **[Chapter 3: Reading Institutional Footprints (Volume & VSA)](chapters/03-institutional-footprints-volume-vsa.md)** — Effort vs. result on individual bars, Volume Spread Analysis (`VSA`), Weis Wave cumulative swing volume, and Buff Dormeier's `VPCI` trend confirmation *(Williams, Dormeier, Weis)*.
 
 ### Part II: Identifying Market Leaders (Selection)
-Focus capital exclusively on the highest-momentum names supported by accelerating fundamentals, institutional sponsorship, and leading industry groups.
+Focus your capital on true market leaders backed by accelerating earnings, institutional sponsorship, and strong industry groups.
 
-- **[Chapter 4: Fundamental & Technical Superperformance](chapters/04-fundamental-technical-superperformance.md)** — Synthesizing CAN SLIM and SEPA: earnings acceleration, institutional sponsorship, and price/fundamental alignment *(O'Neil, Minervini)*.
-- **[Chapter 5: Sector Rotation & Relative Strength](chapters/05-sector-rotation-relative-strength.md)** — Top-down market health, spotting leading industry groups early, and filtering laggards with Relative Strength lines *(Weinstein, O'Neil, Minervini)*.
+- **[Chapter 4: Fundamental & Technical Superperformance](chapters/04-fundamental-technical-superperformance.md)** — Combining `CAN SLIM` and `SEPA`: quarterly earnings and sales acceleration, margin expansion (`Code 33`), P/E myths, and earnings-quality red flags *(O'Neil, Minervini)*.
+- **[Chapter 5: Sector Rotation & Relative Strength](chapters/05-sector-rotation-relative-strength.md)** — Reading broad market health (`Distribution Days`, `Follow-Through Days`, breadth), spotting top industry groups early, and filtering laggards with Relative Strength (`RS`) *(Weinstein, O'Neil, Minervini)*.
 
 ### Part III: Precision Timing, VWAP & Order Flow (Execution)
-Enter at exact points of tight risk and institutional inflection—long in Stage 2 uptrends, short in Stage 4 downtrends.
+Enter where your risk is tightest and institutions are forced to defend price—or step aside and sell into late-stage distribution.
 
-- **[Chapter 6: Anchored VWAP & MIDAS (The Institutional Anchor)](chapters/06-anchored-vwap-midas.md)** — Combining price, time, and volume from earnings, IPOs, swing extremes, and Stage 2 breakouts to track institutional average cost *(Shannon, Coles & Hawkins)*.
-- **[Chapter 7: High-Probability Entries (VCPs, Pocket Pivots & Springs)](chapters/07-high-probability-entries.md)** — Unifying Volatility Contraction Patterns (VCP), Pocket Pivots, Buyable Gap-Ups, and Wyckoff Springs into one entry playbook *(Minervini, Morales & Kacher, Weis, Villahermosa)*.
-- **[Chapter 8: Trading Both Sides (Stage 3 Tops & Stage 4 Shorting)](chapters/08-trading-both-sides.md)** — Recognizing distribution, climax tops, and institutional liquidation; executing rule-based Stage 4 short setups *(Weinstein, O'Neil, Morales & Kacher)*.
+- **[Chapter 6: Anchored VWAP & MIDAS (The Institutional Anchor)](chapters/06-anchored-vwap-midas.md)** — Anchoring `VWAP` to earnings gaps, IPOs, swing highs/lows, and breakouts to track institutional breakeven cost, `AVWAP` Pinches, and `AVWAP` Handoffs *(Shannon, Coles & Hawkins)*.
+- **[Chapter 7: High-Probability Entries (VCPs, Pocket Pivots & Springs)](chapters/07-high-probability-entries.md)** — Unifying Volatility Contraction Patterns (`VCP`), `3-C` cheats, Pocket Pivots, Buyable Gap-Ups (`BGU`), and Wyckoff Springs into one risk-first entry playbook *(Minervini, Morales & Kacher, Weis, Villahermosa)*.
+- **[Chapter 8: Trading Both Sides (Stage 3 Tops & Stage 4 Shorting)](chapters/08-trading-both-sides.md)** — Recognizing Climax Tops, Exhaustion Gaps, and institutional distribution to protect Stage 2 gains—plus optional rule-based Stage 4 short setups in bear markets *(Weinstein, O'Neil, Morales & Kacher)*.
 
 ### Part IV: The Quantitative Engine (Risk & Position Sizing)
-Protect capital, engineer positive expectancy, and scale exposure systematically according to volatility and portfolio heat.
+Engineer positive expectancy, normalize every trade to $1R$, and manage winners without suffering fatal drawdowns.
 
-- **[Chapter 9: Expectancy, R-Multiples & Asymmetric Risk](chapters/09-expectancy-r-multiples-risk.md)** — Mathematical expectancy, thinking in $R$-multiples, and capping losses to prevent geometric drawdown ruin *(Tharp, Minervini)*.
-- **[Chapter 10: Position Sizing, Pyramiding & Trade Management](chapters/10-position-sizing-pyramiding-management.md)** — Fixed fractional and volatility-based sizing, pyramiding into strength, trailing stops via moving averages and AVWAP, and exit tactics *(Tharp, O'Neil, Minervini, Shannon)*.
+- **[Chapter 9: Expectancy, R-Multiples & Asymmetric Risk](chapters/09-expectancy-r-multiples-risk.md)** — The real math behind a trading edge, thinking in $R$-multiples, drawdown-recovery asymmetry, and keeping losses capped at `≤ 10%` *(Tharp, Minervini)*.
+- **[Chapter 10: Position Sizing, Pyramiding & Trade Management](chapters/10-position-sizing-pyramiding-management.md)** — Percent Risk and Volatility sizing, Progressive Exposure, risk-neutral pyramiding, trailing stops (`50-DMA`, `AVWAP`), and knowing when to hold vs. sell into strength *(Tharp, O'Neil, Minervini, Shannon)*.
 
 ### Part V: The Probabilistic Mindset (Psychology & Synthesis)
-Execute the complete edge consistently across large sample sizes without prediction bias or emotional interference.
+Execute your rules calmly over large sample sizes and run the entire playbook as a repeatable weekly and daily routine.
 
-- **[Chapter 11: Thinking in Probabilities & Accepting Risk](chapters/11-probabilistic-mindset.md)** — Eliminating prediction bias, executing context-driven rules over large samples, and preventing self-sabotage *(Douglas, Minervini, Dalton)*.
-- **[Chapter 12: The Unified Trading Playbook & Daily Routine](chapters/12-unified-playbook-daily-routine.md)** — End-to-end daily and weekly operating workflow integrating macro regime checks, RS screening, Wyckoff/AVWAP charting, $R$-multiple sizing, and post-trade review *(All 14 sources)*.
-
----
-
-!!! info "Project Build Status"
-    This site is currently in **Phase 2 (Scaffolding)**. Chapters contain structural outlines pending Phase 3 research briefs and Phase 4 iterative drafting.
+- **[Chapter 11: Thinking in Probabilities & Accepting Risk](chapters/11-probabilistic-mindset.md)** — Accepting risk before clicking buy, executing 20-trade sample blocks without emotional sabotage, and neutralizing 13 classic cognitive biases *(Douglas, Minervini, Dalton, Tharp)*.
+- **[Chapter 12: The Unified Trading Playbook & Daily Routine](chapters/12-unified-playbook-daily-routine.md)** — Your step-by-step Weekend, Daily Pre-Market, Intraday, and Post-Market workflow integrating macro checks, `RS` scans, `AVWAP`/`VCP` staging, $1R$ sizing, and trade journaling *(All 14 sources)*.

@@ -90,7 +90,7 @@ Opening a brilliant restaurant on a boarded-up dead end starves you of foot traf
 !!! example "On the Chart: True RS Leader vs. Sympathy Laggard in a Hot Subgroup"
     **Semiconductor Equipment** climbs into the **Top 10 of 197 subgroups** during a market recovery:
 
-    - **True Leader (`APEX`):** During a 10% S&P drop, `APEX` pulls back just 8% from **\$100.00 to \$92.00**, holds an **RS Rating of 94**, prints fresh RS-line highs inside a tight **\$97.00–\$100.00** coil, and confirms alongside two peers. Buying `APEX` at **\$100.00** on +65% volume with a **\$94.00** stop (`1R = \$6.00`) rides cleanly to **\$135.00** (`+5.8R`).
+    - **True Leader (`APEX`):** During a 10% S&P drop, `APEX` pulls back just 8% from **\$100.00 to \$92.00**, holds an **RS Rating of 94**, prints fresh RS-line highs inside a tight **\$97.00–\$100.00** coil, and confirms alongside two peers. Buying `APEX` at **\$100.00** on +65% volume with a **\$94.00** stop (**$1R$ = \$6.00**) rides cleanly to **\$135.00** (`+5.8R`).
     - **Sympathy Laggard (`LAGG`):** Same subgroup at **\$28.00**, down **42%** from a **\$48.00** peak with a cheap P/E, **RS Rating 58**, and a drooping RS line. Laggard buyers get trapped under heavy breakeven supply at **\$34.00–\$40.00** before `LAGG` fades back to **\$25.00**.
 
     **Daily Chart Rule:** Buy the **#1 or #2 RS and earnings leader** in a strong subgroup—never the "cheaper" sympathy laggard.
@@ -117,7 +117,7 @@ Picture two runners hitting a muddy uphill stretch. Runner A slows from a 6-minu
 !!! example "On the Chart: Mansfield Zero-Line Cross & Virgin Territory Breakout"
     Medical-device stock **VITA** builds a 10-month Stage 1 base below a three-year-old **\$30.00** peak. It rallies 50% from **\$20.00** to **\$30.00**, then tightens for three weeks between **\$28.50 and \$30.00** on volume 40% below average. Its **RS Rating hits 88**, its daily RS line hits a 12-month high *inside* the coil, and weekly **Mansfield RS crosses from `-0.04` above `0.00`**.
 
-    As `VITA` clears **\$30.20** into **virgin 10-year territory** on **2.4× weekly volume** (**Triple Confirmation Pattern**), buying **300 shares at \$30.25** with a **\$28.25** stop (`1R = \$2.00`, `\$600` risk) captures a Stage 2 run toward **\$48.00+** (`+8.8R`). Meanwhile, peer **DRAG** breaks out at **\$22.00** into 1-year-old trapped supply at **\$24.50** with negative Mansfield RS (`-0.12`) and stalls immediately.
+    As `VITA` clears **\$30.20** into **virgin 10-year territory** on **2.4× weekly volume** (**Triple Confirmation Pattern**), buying **300 shares at \$30.25** with a **\$28.25** stop (**$1R$ = \$2.00**, **\$600** risk) captures a Stage 2 run toward **\$48.00+** (`+8.8R`). Meanwhile, peer **DRAG** breaks out at **\$22.00** into 1-year-old trapped supply at **\$24.50** with negative Mansfield RS (`-0.12`) and stalls immediately.
 
 | Metric | Formula / Logic | Timeframe | Bullish Threshold | What It Is *Not* / Mistake |
 |---|---|---|---|---|

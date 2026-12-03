@@ -12,7 +12,7 @@
 
 A cheetah never wastes energy chasing every target on the savanna. It waits patiently in stillness, stalks only the highest-probability quarry, strikes explosively when the odds tilt cleanly in its favor, and aborts the chase immediately if it misses.
 
-**Cheetah Trading Playbook** synthesizes **14 foundational trading books** into one practical, jargon-free operating system for **stocks-only momentum and swing trading** — unifying market structure, volume footprints, earnings leadership, `AVWAP` timing, $R$-multiple risk control, and probabilistic execution.
+**Cheetah Trading Playbook** synthesizes **14 foundational trading books** into one practical, jargon-free operating system for **stocks-only momentum and swing trading** — unifying market structure, volume footprints, earnings leadership, `AVWAP` timing, `R`-multiple risk control, and probabilistic execution.
 
 ---
 
@@ -65,7 +65,7 @@ Every core idea climbs the same **4-Step Concept Ladder** so you never hit a wal
 | **III. Precision Timing** | [**Ch 6:** Anchored VWAP & MIDAS](docs/chapters/06-anchored-vwap-midas.md) | Anchoring `VWAP` to gaps, IPOs, swings, `AVWAP` Pinches, and Handoffs | Shannon, Coles & Hawkins |
 | **III. Precision Timing** | [**Ch 7:** High-Probability Entries](docs/chapters/07-high-probability-entries.md) | `VCP`, `3-C` cheats, Pocket Pivots, `BGU`, and Wyckoff Springs | Minervini, Morales & Kacher, Weis, Villahermosa |
 | **III. Precision Timing** | [**Ch 8:** Trading Both Sides](docs/chapters/08-trading-both-sides.md) | Climax Tops, Exhaustion Gaps, Stage 3 defense, and Stage 4 shorting | Weinstein, O'Neil, Morales & Kacher |
-| **IV. Quantitative Engine** | [**Ch 9:** Expectancy, R-Multiples & Risk](docs/chapters/09-expectancy-r-multiples-risk.md) | Positive expectancy, $1R$ framing, drawdown asymmetry, and `≤ 10%` loss caps | Tharp, Minervini |
+| **IV. Quantitative Engine** | [**Ch 9:** Expectancy, R-Multiples & Risk](docs/chapters/09-expectancy-r-multiples-risk.md) | Positive expectancy, `1R` framing, drawdown asymmetry, and `≤ 10%` loss caps | Tharp, Minervini |
 | **IV. Quantitative Engine** | [**Ch 10:** Position Sizing, Pyramiding & Exits](docs/chapters/10-position-sizing-pyramiding-management.md) | Percent-risk & `ATR` sizing, Progressive Exposure, pyramiding, and trailing stops | Tharp, O'Neil, Minervini, Shannon |
 | **V. Mindset & Routine** | [**Ch 11:** Thinking in Probabilities](docs/chapters/11-probabilistic-mindset.md) | Accepting risk upfront, 20-trade sample blocks, and neutralizing 13 cognitive biases | Douglas, Minervini, Dalton, Tharp |
 | **V. Mindset & Routine** | [**Ch 12:** The Unified Playbook & Daily Routine](docs/chapters/12-unified-playbook-daily-routine.md) | Weekend, Pre-Market, Intraday, and Post-Market checklists tying everything together | All 14 sources synthesized |

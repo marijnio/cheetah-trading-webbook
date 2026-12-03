@@ -52,29 +52,11 @@
     <!-- Vertical Divider -->
     <line x1="392" y1="54" x2="392" y2="266" stroke="#F0B44C" stroke-opacity="0.20" stroke-width="1"/>
 
-    <!-- Editorial Eyebrow -->
-    <text x="434" y="88" fill="#F0B44C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">STOCKS-ONLY MOMENTUM &amp; SWING SYSTEM</text>
-
     <!-- Main Book Title -->
-    <text x="432" y="148" fill="#FAF6EE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Cheetah Trading Playbook</text>
+    <text x="432" y="152" fill="#FAF6EE" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.6">Cheetah Trading Playbook</text>
 
     <!-- Subtitle -->
-    <text x="434" y="188" fill="#C9C0B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Stalking Market Leaders, Striking with Precision, and Protecting Your Capital</text>
-
-    <!-- Four Gold-Bordered Pill Badges -->
-    <g transform="translate(434, 218)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.7">
-      <rect x="0" y="0" width="164" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="82" y="20" text-anchor="middle" fill="#F0B44C">14 CLASSIC SOURCES</text>
-
-      <rect x="176" y="0" width="124" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="238" y="20" text-anchor="middle" fill="#F0B44C">12 CHAPTERS</text>
-
-      <rect x="312" y="0" width="166" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="395" y="20" text-anchor="middle" fill="#F0B44C">STOCKS-ONLY SWING</text>
-
-      <rect x="490" y="0" width="168" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="574" y="20" text-anchor="middle" fill="#F0B44C">63 HOVER TOOLTIPS</text>
-    </g>
+    <text x="434" y="196" fill="#C9C0B3" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400">Stalking Market Leaders, Striking with Precision, and Protecting Your Capital</text>
 
     <!-- Crisp Bottom Gold Trim Bar -->
     <rect x="0" y="315" width="1200" height="5" fill="#F0B44C"/>

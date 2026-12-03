@@ -61,3 +61,10 @@ Execute your rules calmly over large sample sizes and run the entire playbook as
 
 - **[Chapter 11: Thinking in Probabilities & Accepting Risk](chapters/11-probabilistic-mindset.md)** — Accepting risk before clicking buy, executing 20-trade sample blocks without emotional sabotage, and neutralizing 13 classic cognitive biases *(Douglas, Minervini, Dalton, Tharp)*.
 - **[Chapter 12: The Unified Trading Playbook & Daily Routine](chapters/12-unified-playbook-daily-routine.md)** — Your step-by-step Weekend, Daily Pre-Market, Intraday, and Post-Market workflow integrating macro checks, `RS` scans, `AVWAP`/`VCP` staging, $1R$ sizing, and trade journaling *(All 14 sources)*.
+
+---
+
+!!! note "Editorial Note & Financial Disclaimer"
+    **AI Assistance Disclosure:** *The text in this web book was generated with AI assistance to synthesize concepts from the cited trading literature, with light human editing and structural curation.*
+
+    **Financial Disclaimer:** *This content is for educational and informational purposes only and does not constitute financial or investment advice.*

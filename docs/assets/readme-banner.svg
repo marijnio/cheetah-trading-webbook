@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Cheetah Trading Playbook — Stalking Market Leaders, Striking with Precision, and Protecting Your Capital">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171411"/>
+      <stop offset="55%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#0D0C0A"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8841E"/>
+      <stop offset="50%" stop-color="#F0B44C"/>
+      <stop offset="100%" stop-color="#C8841E"/>
+    </linearGradient>
+    <linearGradient id="chartFade" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F0B44C" stop-opacity="0.00"/>
+      <stop offset="100%" stop-color="#F0B44C" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Obsidian Background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Vertical Grid Hairlines -->
+    <g stroke="#F0B44C" stroke-opacity="0.06" stroke-width="1">
+      <line x1="160" y1="0" x2="160" y2="320"/>
+      <line x1="320" y1="0" x2="320" y2="320"/>
+      <line x1="480" y1="0" x2="480" y2="320"/>
+      <line x1="640" y1="0" x2="640" y2="320"/>
+      <line x1="800" y1="0" x2="800" y2="320"/>
+      <line x1="960" y1="0" x2="960" y2="320"/>
+      <line x1="1120" y1="0" x2="1120" y2="320"/>
+    </g>
+
+    <!-- Subtle Ascending Stage-2 Momentum Contour in Background -->
+    <polygon points="40,295 220,270 350,278 460,245 580,255 710,198 810,208 940,124 1030,136 1165,48 1200,48 1200,320 40,320" fill="url(#chartFade)"/>
+    <polyline points="40,295 220,270 350,278 460,245 580,255 710,198 810,208 940,124 1030,136 1165,48" fill="none" stroke="#F0B44C" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="5 5"/>
+
+    <!-- Subtle Warm Halo Behind Cheetah -->
+    <ellipse cx="205" cy="156" rx="145" ry="96" fill="#F0B44C" fill-opacity="0.06"/>
+
+    <!-- Standing Cheetah Silhouette (140x80.5 scaled 2.15 -> ~301x173) -->
+    <g transform="translate(56, 66) scale(2.12)">
+      <path fill="#F0B44C" d="M4.00 13.98 C4.58 13.13, 5.75 11.64, 6.24 10.71 C6.73 9.78, 6.68 8.61, 7.27 7.79 C7.86 6.96, 8.98 5.70, 10.20 5.20 C11.41 4.71, 13.91 4.62, 15.36 4.52 C16.80 4.41, 18.65 4.44, 19.83 4.52 C21.02 4.59, 21.93 4.80, 23.28 5.03 C24.62 5.26, 27.03 5.96, 28.78 6.07 C30.54 6.17, 33.30 6.03, 34.98 5.72 C36.66 5.41, 38.63 4.15, 39.97 4.00 C41.31 3.85, 42.51 4.09, 43.93 4.69 C45.35 5.28, 47.58 7.08, 49.43 7.96 C51.29 8.84, 53.79 10.02, 56.32 10.54 C58.85 11.06, 63.20 11.30, 66.30 11.40 C69.40 11.50, 73.82 11.43, 76.97 11.23 C80.12 11.02, 84.40 10.26, 87.30 10.02 C90.19 9.79, 93.87 9.45, 96.25 9.68 C98.62 9.91, 101.45 10.72, 103.13 11.57 C104.81 12.42, 106.27 13.86, 107.43 15.36 C108.59 16.86, 110.00 19.23, 110.87 21.55 C111.75 23.88, 112.61 28.01, 113.28 30.85 C113.95 33.69, 114.55 37.96, 115.35 40.49 C116.15 43.01, 117.43 46.04, 118.62 47.71 C119.81 49.39, 121.84 51.03, 123.26 51.67 C124.68 52.32, 127.00 52.56, 128.08 52.02 C129.17 51.47, 130.13 49.32, 130.49 48.06 C130.85 46.79, 130.13 44.59, 130.49 43.58 C130.85 42.58, 132.28 41.93, 132.90 41.35 C133.53 41.79, 134.85 42.06, 135.31 43.07 C135.78 44.07, 136.21 46.48, 136.00 48.06 C135.79 49.63, 134.99 52.30, 133.93 53.56 C132.88 54.83, 130.70 56.21, 128.94 56.49 C127.19 56.77, 124.12 56.36, 122.23 55.46 C120.35 54.55, 117.88 52.51, 116.38 50.47 C114.88 48.43, 113.26 44.70, 112.25 41.86 C111.24 39.02, 110.34 34.53, 109.67 31.54 C109.00 28.54, 108.27 24.40, 107.78 21.90 C107.95 23.78, 108.44 26.49, 108.46 29.13 C108.49 31.76, 108.10 36.46, 107.95 39.45 C107.79 42.45, 107.20 46.28, 107.43 49.09 C107.66 51.90, 108.96 55.84, 109.50 58.21 C108.96 60.22, 107.90 63.76, 107.43 65.96 C106.97 68.15, 106.63 71.39, 106.40 72.84 C106.17 74.29, 106.02 74.88, 105.88 75.59 C104.76 75.82, 102.95 76.43, 101.58 76.45 C100.21 76.48, 98.01 75.94, 96.76 75.77 C96.67 75.27, 95.88 74.39, 96.42 73.87 C96.96 73.36, 99.34 73.20, 100.38 72.32 C101.41 71.45, 102.76 69.65, 103.30 68.02 C103.84 66.39, 103.99 63.24, 103.99 61.48 C103.99 59.73, 103.48 57.66, 103.30 56.32 C102.81 57.75, 101.74 60.02, 101.41 61.83 C101.07 63.63, 101.45 66.89, 101.06 68.37 C100.68 69.84, 99.41 70.78, 98.83 71.63 C97.53 71.90, 95.00 72.69, 93.84 72.67 C92.67 72.64, 91.80 71.78, 91.08 71.46 C91.31 70.97, 91.22 70.03, 91.94 69.57 C92.67 69.11, 95.07 69.22, 95.90 68.37 C96.73 67.51, 97.53 65.52, 97.45 63.89 C97.37 62.26, 96.29 59.67, 95.38 57.52 C94.48 55.38, 92.64 52.11, 91.43 49.61 C90.21 47.10, 88.56 43.44, 87.30 40.83 C86.03 38.22, 84.11 34.46, 82.99 32.22 C81.43 32.18, 79.01 31.66, 76.97 32.05 C74.93 32.44, 71.98 34.01, 69.40 34.81 C66.82 35.61, 62.75 37.18, 59.76 37.39 C56.77 37.59, 52.12 36.50, 49.43 36.18 C48.81 37.03, 47.36 37.67, 47.02 39.45 C46.69 41.23, 47.04 45.48, 47.20 48.06 C47.35 50.64, 47.83 54.29, 48.06 56.66 C48.29 59.04, 48.67 62.24, 48.75 63.89 C48.82 65.54, 48.62 66.69, 48.57 67.68 C47.50 67.99, 45.66 68.80, 44.44 68.88 C43.23 68.96, 41.51 68.37, 40.49 68.19 C40.57 67.66, 40.36 66.93, 40.83 66.13 C41.29 65.33, 43.25 64.54, 43.58 62.86 C43.92 61.18, 43.30 57.47, 43.07 54.94 C42.83 52.41, 42.34 48.37, 42.03 45.99 C41.72 43.62, 41.27 40.90, 41.00 39.11 C40.64 40.54, 39.88 42.34, 39.62 44.62 C39.37 46.89, 39.38 51.49, 39.28 54.25 C39.18 57.02, 39.09 61.17, 38.94 63.03 C38.78 64.89, 38.43 65.70, 38.25 66.64 C37.04 66.96, 35.00 67.75, 33.60 67.85 C32.21 67.95, 30.16 67.47, 28.95 67.33 C29.00 66.84, 28.46 65.93, 29.13 65.44 C29.80 64.95, 32.47 65.07, 33.43 64.06 C34.38 63.06, 35.11 60.72, 35.49 58.73 C35.88 56.74, 36.01 53.34, 36.01 50.81 C36.01 48.28, 35.93 44.13, 35.49 41.86 C35.06 39.59, 34.01 37.42, 33.08 35.67 C32.16 33.91, 30.36 31.84, 29.30 30.16 C28.24 28.48, 27.16 25.93, 26.03 24.48 C24.89 23.03, 23.40 21.43, 21.73 20.52 C20.05 19.62, 16.91 18.87, 14.84 18.46 C12.78 18.04, 9.38 18.10, 7.96 17.77 C6.54 17.43, 5.97 16.79, 5.38 16.22 C4.78 15.65, 4.36 14.56, 4.00 13.98 Z"/>
+    </g>
+
+    <!-- Savanna Horizon Rule Under Cheetah -->
+    <line x1="64" y1="242" x2="344" y2="242" stroke="#F0B44C" stroke-opacity="0.38" stroke-width="1.5"/>
+
+    <!-- Vertical Divider -->
+    <line x1="392" y1="54" x2="392" y2="266" stroke="#F0B44C" stroke-opacity="0.20" stroke-width="1"/>
+
+    <!-- Editorial Eyebrow -->
+    <text x="434" y="88" fill="#F0B44C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">STOCKS-ONLY MOMENTUM &amp; SWING SYSTEM</text>
+
+    <!-- Main Book Title -->
+    <text x="432" y="148" fill="#FAF6EE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Cheetah Trading Playbook</text>
+
+    <!-- Subtitle -->
+    <text x="434" y="188" fill="#C9C0B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Stalking Market Leaders, Striking with Precision, and Protecting Your Capital</text>
+
+    <!-- Four Gold-Bordered Pill Badges -->
+    <g transform="translate(434, 218)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.7">
+      <rect x="0" y="0" width="164" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="82" y="20" text-anchor="middle" fill="#F0B44C">14 CLASSIC SOURCES</text>
+
+      <rect x="176" y="0" width="124" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="238" y="20" text-anchor="middle" fill="#F0B44C">12 CHAPTERS</text>
+
+      <rect x="312" y="0" width="166" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="395" y="20" text-anchor="middle" fill="#F0B44C">STOCKS-ONLY SWING</text>
+
+      <rect x="490" y="0" width="168" height="32" rx="16" fill="#1F1B16" stroke="#F0B44C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="574" y="20" text-anchor="middle" fill="#F0B44C">63 HOVER TOOLTIPS</text>
+    </g>
+
+    <!-- Crisp Bottom Gold Trim Bar -->
+    <rect x="0" y="315" width="1200" height="5" fill="#F0B44C"/>
+  </g>
+</svg>

@@ -10,6 +10,8 @@ repo_name: marijnio/cheetah-trading-webbook
 theme:
   name: material
   language: en
+  logo: assets/cheetah-logo.svg
+  favicon: assets/cheetah-favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default

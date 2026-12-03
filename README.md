@@ -1,4 +1,6 @@
-# Unified Trading Playbook (`cheetah-trading-webbook`)
+# Trade like a Cheetah
+
+**Stalking Market Leaders, Striking with Precision, and Protecting Your Capital**
 
 A cohesive, publication-grade web book synthesizing **14 foundational trading books** into one end-to-end operating system for **stocks-only momentum and swing trading** (technical structure + fundamental acceleration + strict $R$-multiple risk control).
 

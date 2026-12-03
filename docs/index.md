@@ -1,12 +1,14 @@
-# Unified Trading Playbook
+# Trade like a Cheetah
 
-*A practical, retail-friendly synthesis of 14 foundational trading books—built into one cohesive operating system for momentum and swing trading stocks.*
+*Stalking Market Leaders, Striking with Precision, and Protecting Your Capital*
 
 ---
 
 ## Why This Playbook Exists
 
-Most trading books teach just one piece of the puzzle—chart patterns, volume, earnings growth, position sizing, or trading psychology. Left on your own, you're forced to guess how to connect them when real money is on the line.
+A cheetah never wastes energy chasing every target on the savanna. It waits patiently in stillness, stalks only the highest-probability quarry, strikes explosively when the odds tilt cleanly in its favor, and aborts the chase immediately if it misses. Great stock swing trading works the exact same way.
+
+Most trading books teach just one piece of that puzzle—chart patterns, volume, earnings growth, position sizing, or trading psychology. Left on your own, you're forced to guess how to connect them when real money is on the line.
 
 This web book weaves **14 classic trading works** into one end-to-end stock-trading system organized around five sequential questions: **What regime are we in?** → **Which stocks lead?** → **Where do we enter and exit?** → **How many shares do we buy?** → **How do we execute calmly over hundreds of trades?**
 

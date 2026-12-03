@@ -1,6 +1,6 @@
 # Editorial & Technical Style Guide
 
-This guide governs every chapter of **Trade like a Cheetah** so the finished 12-chapter web book reads as a clear, cohesive, mentorship-grade trading manual rather than 14 disconnected book summaries or an intimidating academic specification.
+This guide governs every chapter of the **Cheetah Trading Playbook** so the finished 12-chapter web book reads as a clear, cohesive, mentorship-grade trading manual rather than 14 disconnected book summaries or an intimidating academic specification.
 
 ---
 

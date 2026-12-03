@@ -1,4 +1,4 @@
-# Trade like a Cheetah
+# Cheetah Trading Playbook
 
 *Stalking Market Leaders, Striking with Precision, and Protecting Your Capital*
 

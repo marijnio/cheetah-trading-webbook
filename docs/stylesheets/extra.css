@@ -1,7 +1,119 @@
-/* Publication-grade reading typography and layout refinements */
+/* Publication-grade reading typography, Savanna Gold & Obsidian palette, and layout refinements */
 :root {
   --md-text-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --md-code-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Light Mode — Warm Editorial Ivory & Burnished Savanna Gold */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #141210;
+  --md-primary-fg-color--light: #28231E;
+  --md-primary-fg-color--dark: #0A0908;
+  --md-primary-bg-color: #FAF6EE;
+  --md-primary-bg-color--light: rgba(250, 246, 238, 0.72);
+
+  --md-accent-fg-color: #B87314;
+  --md-accent-fg-color--transparent: rgba(184, 115, 20, 0.12);
+  --md-accent-bg-color: #FCFBF8;
+
+  --md-default-bg-color: #FCFBF8;
+  --md-default-bg-color--light: rgba(252, 251, 248, 0.72);
+  --md-default-bg-color--lighter: rgba(252, 251, 248, 0.32);
+  --md-default-bg-color--lightest: rgba(252, 251, 248, 0.12);
+
+  --md-default-fg-color: #1C1917;
+  --md-default-fg-color--light: #575049;
+  --md-default-fg-color--lighter: #857B70;
+  --md-default-fg-color--lightest: #E7DFD1;
+
+  --md-typeset-a-color: #9E5D08;
+  --md-code-bg-color: #F4EFE6;
+  --md-code-fg-color: #292524;
+
+  --md-footer-bg-color: #141210;
+  --md-footer-bg-color--dark: #0B0A09;
+
+  --ctp-gold: #C8841E;
+  --ctp-gold-soft: rgba(200, 132, 30, 0.09);
+  --ctp-emerald: #1F6E5A;
+  --ctp-emerald-soft: rgba(31, 110, 90, 0.08);
+  --ctp-slate-accent: #5C5346;
+  --ctp-slate-soft: rgba(92, 83, 70, 0.08);
+  --ctp-danger: #B83B28;
+  --ctp-danger-soft: rgba(184, 59, 40, 0.08);
+  --ctp-surface-alt: #F3ECE1;
+}
+
+/* Dark Mode — Deep Obsidian-Espresso & Luminous Savanna Gold */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #141210;
+  --md-primary-fg-color--light: #26221D;
+  --md-primary-fg-color--dark: #0A0908;
+  --md-primary-bg-color: #FAF6EE;
+  --md-primary-bg-color--light: rgba(250, 246, 238, 0.72);
+
+  --md-accent-fg-color: #F0B44C;
+  --md-accent-fg-color--transparent: rgba(240, 180, 76, 0.14);
+  --md-accent-bg-color: #121110;
+
+  --md-default-bg-color: #121110;
+  --md-default-bg-color--light: rgba(18, 17, 16, 0.75);
+  --md-default-bg-color--lighter: rgba(18, 17, 16, 0.35);
+  --md-default-bg-color--lightest: rgba(18, 17, 16, 0.14);
+
+  --md-default-fg-color: #EFECE6;
+  --md-default-fg-color--light: #BDB5A8;
+  --md-default-fg-color--lighter: #8C8377;
+  --md-default-fg-color--lightest: #2B2722;
+
+  --md-typeset-a-color: #F0B44C;
+  --md-code-bg-color: #1C1A17;
+  --md-code-fg-color: #F3EFE8;
+
+  --md-footer-bg-color: #0D0C0B;
+  --md-footer-bg-color--dark: #080707;
+
+  --ctp-gold: #F0B44C;
+  --ctp-gold-soft: rgba(240, 180, 76, 0.10);
+  --ctp-emerald: #4DB69A;
+  --ctp-emerald-soft: rgba(77, 182, 154, 0.10);
+  --ctp-slate-accent: #A89F91;
+  --ctp-slate-soft: rgba(168, 159, 145, 0.10);
+  --ctp-danger: #E57360;
+  --ctp-danger-soft: rgba(229, 115, 96, 0.10);
+  --ctp-surface-alt: #1C1916;
+}
+
+/* Header & Navigation */
+.md-header {
+  border-bottom: 2px solid var(--ctp-gold);
+  box-shadow: 0 2px 10px rgba(10, 9, 8, 0.22);
+}
+
+.md-search__form {
+  background-color: rgba(255, 250, 240, 0.08);
+  border: 1px solid rgba(240, 180, 76, 0.18);
+  border-radius: 4px;
+}
+
+.md-search__form:hover {
+  background-color: rgba(255, 250, 240, 0.13);
+}
+
+.md-nav__link--active {
+  font-weight: 600;
+  color: var(--md-typeset-a-color);
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.55rem;
+  width: auto;
+}
+
+/* Typography & Layout */
+.md-grid {
+  max-width: 68rem;
 }
 
 .md-typeset {
@@ -13,6 +125,7 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   margin-bottom: 0.8em;
+  color: var(--md-default-fg-color);
 }
 
 .md-typeset h2 {
@@ -28,30 +141,107 @@
   margin-top: 1.5em;
 }
 
+.md-typeset blockquote {
+  border-left: 0.22rem solid var(--ctp-gold);
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset abbr {
+  border-bottom: 1px dotted var(--ctp-gold);
+  text-decoration: none;
+}
+
+/* Tables */
 .md-typeset table:not([class]) {
   font-size: 0.78rem;
   border-radius: 4px;
+  border: 1px solid var(--md-default-fg-color--lightest);
 }
 
 .md-typeset table:not([class]) th {
   font-weight: 600;
-  background-color: var(--md-default-fg-color--lightest);
+  background-color: var(--ctp-surface-alt);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
 }
 
+.md-typeset table:not([class]) tr:hover td {
+  background-color: var(--ctp-gold-soft);
+}
+
+/* Admonitions & Collapsible Drawers */
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: 0.8rem;
+  border-width: 0 0 0 0.22rem;
+  box-shadow: 0 1px 4px rgba(10, 9, 8, 0.06);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--ctp-gold);
+}
+
+.md-typeset .tip > .admonition-title,
+.md-typeset .tip > summary {
+  background-color: var(--ctp-gold-soft);
+}
+
+.md-typeset .tip > .admonition-title::before,
+.md-typeset .tip > summary::before {
+  background-color: var(--ctp-gold);
+}
+
+.md-typeset .admonition.example,
+.md-typeset details.example {
+  border-color: var(--ctp-emerald);
+}
+
+.md-typeset .example > .admonition-title,
+.md-typeset .example > summary {
+  background-color: var(--ctp-emerald-soft);
+}
+
+.md-typeset .example > .admonition-title::before,
+.md-typeset .example > summary::before {
+  background-color: var(--ctp-emerald);
+}
+
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-color: var(--ctp-slate-accent);
+}
+
+.md-typeset .info > .admonition-title,
+.md-typeset .info > summary {
+  background-color: var(--ctp-slate-soft);
+}
+
+.md-typeset .info > .admonition-title::before,
+.md-typeset .info > summary::before {
+  background-color: var(--ctp-slate-accent);
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--ctp-danger);
+}
+
+.md-typeset .warning > .admonition-title,
+.md-typeset .warning > summary {
+  background-color: var(--ctp-danger-soft);
+}
+
+.md-typeset .warning > .admonition-title::before,
+.md-typeset .warning > summary::before {
+  background-color: var(--ctp-danger);
+}
+
+/* Tasklist Checkboxes */
 .md-typeset .task-list-item {
   list-style-type: none;
 }
 
-.md-typeset .admonition {
-  font-size: 0.8rem;
-}
-
-.md-grid {
-  max-width: 68rem;
-}
-
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg {
-  height: 1.55rem;
-  width: auto;
+.md-typeset .task-list-control input:checked + .task-list-indicator::before {
+  background-color: var(--ctp-gold);
+  border-color: var(--ctp-gold);
 }

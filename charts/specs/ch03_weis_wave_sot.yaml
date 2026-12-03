@@ -1,0 +1,137 @@
+id: ch03_weis_wave_sot
+title: "BOLT (BOLT) — Weis Wave & Shortening of the Thrust"
+stat_badge: "Wave 1 (+$6) → Wave 2 (+$3) → Wave 3 (+$1.20 SOT)"
+caption: "Weis Wave cumulative volume exposes exhaustion: upward price thrusts shorten (+$6.00 → +$3.00 → +$1.20) before a heavy 22M-share bearish counter-wave flips control."
+layout: single
+width: 920
+
+panels:
+  - symbol: BOLT
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 48.0
+    y_max: 62.5
+    price_height: 280
+    data:
+      source: synthetic
+      seed: 3302
+      start_date: "2024-03-11"
+      freq: daily
+      warmup_bars: 0
+      start_price: 50.0
+      segments:
+        - type: range_box
+          bars: 8
+          low_price: 49.0
+          high_price: 50.6
+          end_price: 50.1
+          volatility: 0.008
+          vol_base: 1400000
+        - type: trend
+          bars: 9
+          target_price: 56.0
+          volatility: 0.012
+          wave_amp: 0.004
+          vol_base: 3100000
+          vol_end: 3600000
+        - type: trend
+          bars: 5
+          target_price: 54.0
+          volatility: 0.009
+          wave_amp: 0.003
+          vol_base: 2000000
+          vol_end: 1900000
+        - type: trend
+          bars: 9
+          target_price: 59.0
+          volatility: 0.011
+          wave_amp: 0.004
+          vol_base: 2900000
+          vol_end: 3300000
+        - type: trend
+          bars: 4
+          target_price: 57.0
+          volatility: 0.008
+          wave_amp: 0.003
+          vol_base: 2200000
+          vol_end: 2100000
+        - type: trend
+          bars: 8
+          target_price: 60.2
+          volatility: 0.009
+          wave_amp: 0.003
+          vol_base: 1700000
+          vol_end: 1800000
+        - type: trend
+          bars: 6
+          target_price: 56.4
+          volatility: 0.014
+          wave_amp: 0.004
+          vol_base: 3600000
+          vol_end: 3900000
+    overlays:
+      - type: sma
+        period: 20
+        label: "SMA(20)"
+        tone: secondary
+        width: 1.4
+    annotations:
+      - type: trend_arrow
+        start_bar: 8
+        start_price: 50.2
+        end_bar: 16
+        end_price: 56.2
+        label: "Wave 1 (+$6.00)"
+        label_dy: -16
+      - type: trend_arrow
+        start_bar: 22
+        start_price: 54.1
+        end_bar: 30
+        end_price: 59.2
+        label: "Wave 2 (+$3.00)"
+        label_dy: -16
+      - type: trend_arrow
+        start_bar: 35
+        start_price: 57.1
+        end_bar: 42
+        end_price: 60.4
+        label: "Wave 3 (+$1.20 SOT)"
+        label_dy: -16
+      - type: callout
+        bar: 48
+        price: 56.4
+        dx_bars: -5.5
+        dy_px: 26
+        text: "Bearish Counter-Wave"
+    volume:
+      enabled: true
+      height: 82
+      unit: millions
+    subpanes:
+      - type: weis_wave
+        height: 98
+        label: "Weis Wave Cumulative Swing Volume (Dark = Up Wave · Gray = Down Wave)"
+        reversal_pct: 0.03
+        annotations:
+          - type: event_tag
+            bar: 16
+            pos: above
+            label: "Wave 1 (~30M)"
+          - type: event_tag
+            bar: 21
+            pos: above
+            label: "PB (~10M)"
+          - type: event_tag
+            bar: 30
+            pos: above
+            label: "Wave 2 (~28M)"
+          - type: event_tag
+            bar: 42
+            pos: above
+            label: "Wave 3 SOT (~14M)"
+          - type: event_tag
+            bar: 48
+            pos: above
+            label: "22M Down"

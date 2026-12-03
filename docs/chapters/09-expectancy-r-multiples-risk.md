@@ -43,6 +43,11 @@ Expressing trades as **$R$-multiples** turns any brokerage statement into a clea
 
     **Daily/Weekly Chart Rule:** Judge strategies by mean $R$ over 30–100+ trades, never by win rate alone.
 
+<figure class="ctp-chart" markdown>
+  ![VRTX Mapping 1R Initial Risk to a +3R Payoff](../assets/charts/ch09_r_multiple_trade_map.svg){ loading=lazy }
+  <figcaption><strong>Figure 9.1 — Framing Trades in $R$-Multiples:</strong> Buying 50 shares at \$40.00 with a \$38.00 structural stop defines \$2.00/share (\$100) as $1R$; climbing to \$46.00 returns exactly $+3R$ (+\$300). Click to expand.</figcaption>
+</figure>
+
 Ground your numbers in reality rather than crystal-ball targets. Minervini contrasts **Theoretical Base Assumptions (TBA)**—guessing a \$30 stock will hit \$34.50 for $+15\%$—with **Result-Based Assumptions (RBA)** and a **Result-Based Assumption Forecast (RBAF)** built from your actual closed trades. Three stats form Minervini's **Trading Triangle**: **average gain**, **average loss**, and **batting average** (percentage of winning trades). Balancing those three keeps your **Expectancy Ratio** above **1.0**.
 
 Audit your log monthly using Minervini's **Stubborn Trader Indicators**: **largest gain vs. largest loss** and **average hold days for winners vs. losers**. If your largest losses dwarf your largest wins—or losers sit in your account longer than winners—ego is overriding discipline. Aim for a **right-skewed personal bell curve**: virtually nothing left of **The Wall** (**$-10\%$**, or **$-1R$**), and a long tail of multi-$R$ winners to the right.

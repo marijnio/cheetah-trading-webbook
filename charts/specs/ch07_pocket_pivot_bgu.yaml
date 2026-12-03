@@ -1,0 +1,153 @@
+id: ch07_pocket_pivot_bgu
+title: "NOVA Systems (NOVA) — Pocket Pivot & Buyable Gap-Up"
+stat_badge: "10-Day Max Down-Vol Beaten → BGU"
+caption: "OHLC daily plot: Pocket Pivot volume (solid) exceeds the largest prior 10-day down-volume bar (hollow), followed three weeks later by an earnings BGU."
+layout: single
+width: 920
+
+panels:
+  - symbol: NOVA
+    timeframe: Daily
+    bar_style: ohlc
+    scale: log
+    y_axis_label: "Price (log)"
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 505
+      start_date: "2024-05-01"
+      freq: daily
+      warmup_bars: 55
+      start_price: 46.0
+      segments:
+        - type: trend
+          bars: 30
+          target_price: 60.4
+          volatility: 0.017
+          wave_amp: 0.015
+          vol_base: 880000
+          vol_end: 1020000
+        - type: range_box
+          bars: 6
+          low_price: 59.4
+          high_price: 61.1
+          end_price: 60.6
+          volatility: 0.010
+          vol_base: 580000
+        - type: bar
+          open: 60.5
+          high: 60.7
+          low: 59.3
+          close: 59.5
+          volume: 820000
+        - type: range_box
+          bars: 5
+          low_price: 59.4
+          high_price: 60.5
+          end_price: 60.1
+          volatility: 0.008
+          vol_base: 520000
+        - type: bar
+          open: 60.0
+          high: 62.6
+          low: 59.8
+          close: 62.4
+          volume: 1180000
+        - type: trend
+          bars: 13
+          target_price: 65.0
+          volatility: 0.012
+          wave_amp: 0.008
+          vol_base: 900000
+          vol_end: 820000
+        - type: bar
+          open: 70.0
+          high: 71.8
+          low: 68.5
+          close: 71.3
+          volume: 2450000
+        - type: trend
+          bars: 18
+          target_price: 79.4
+          volatility: 0.015
+          wave_amp: 0.012
+          vol_base: 1050000
+          vol_end: 1200000
+    overlays:
+      - type: sma
+        period: 10
+        label: "SMA(10)"
+        tone: secondary
+        style: solid
+        width: 1.4
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: tertiary
+        style: dashed
+        width: 1.5
+    bar_highlights:
+      - bar: 42
+        style: bold
+      - bar: 56
+        style: bold
+    annotations:
+      - type: callout
+        bar: 42
+        price: 62.4
+        dx_bars: -7.5
+        dy_px: -34
+        text: "Pocket Pivot $62.20\n(Off 10-DMA)"
+      - type: hline
+        price: 58.50
+        start_bar: 36
+        end_bar: 49
+        style: dotted
+        tone: secondary
+        label: "PP Stop $58.50"
+        label_pos: left
+        label_dy: 11
+      - type: callout
+        bar: 56
+        price: 71.4
+        dx_bars: -7.5
+        dy_px: -30
+        text: "Buyable Gap-Up ($70.00)\n2.1x ATR · 2.4x ADV"
+      - type: hline
+        price: 68.40
+        start_bar: 54
+        end_bar: 72
+        style: dotted
+        tone: primary
+        label: "BGU Low Stop $68.40"
+        label_pos: right
+        label_dy: 11
+    volume:
+      enabled: true
+      height: 115
+      unit: millions
+      adv_period: 50
+      bar_highlights:
+        - bar: 36
+          style: hollow
+        - bar: 42
+          style: bold
+        - bar: 56
+          style: bold
+      annotations:
+        - type: callout
+          bar: 36
+          price: 820000
+          dx_bars: -6.5
+          dy_px: -26
+          size: 10.5
+          text: "10-Day Max Down Vol (820k)"
+          tone: secondary
+        - type: callout
+          bar: 42
+          price: 1180000
+          dx_bars: 5.5
+          dy_px: -24
+          size: 10.5
+          text: "PP Vol (1.18M)"
+          anchor: start

@@ -1,0 +1,112 @@
+id: ch04_power_play_high_tight_flag
+title: "VOLT Energy (VOLT) — Power Play (High Tight Flag)"
+stat_badge: "+110% in 6 Weeks → 8.3% Flag"
+caption: "Velocity Power Play: explosive +110% thrust ($20 → $42) on massive volume, followed by a tight 4-week flag ($38.50–$42.00) on drying supply before clearing $42.00."
+layout: single
+width: 920
+
+panels:
+  - symbol: VOLT
+    timeframe: Weekly
+    bar_style: hlc
+    scale: log
+    y_axis_label: "Price (log)"
+    y_min: 16.5
+    y_max: 52.0
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 4401
+      start_date: "2024-03-01"
+      freq: weekly
+      warmup_bars: 30
+      start_price: 20.0
+      segments:
+        - type: range_box
+          bars: 8
+          low_price: 18.8
+          high_price: 20.8
+          end_price: 20.2
+          volatility: 0.018
+          vol_base: 550000
+        - type: trend
+          bars: 6
+          target_price: 42.0
+          volatility: 0.035
+          wave_amp: 0.015
+          vol_base: 2100000
+          vol_end: 2800000
+        - type: contraction
+          bars: 4
+          high_price: 42.0
+          low_price: 38.5
+          end_price: 41.6
+          trough_at: 0.45
+          vol_start: 850000
+          vol_end: 420000
+        - type: bar
+          open: 41.8
+          high: 46.8
+          low: 41.6
+          close: 46.2
+          volume: 2650000
+        - type: trend
+          bars: 4
+          target_price: 50.5
+          volatility: 0.020
+          vol_base: 1650000
+          vol_end: 1750000
+    overlays:
+      - type: sma
+        period: 10
+        label: "SMA(10-wk)"
+        tone: secondary
+        width: 1.5
+    bar_highlights:
+      - bar: 18
+        style: bold
+    annotations:
+      - type: trend_arrow
+        start_bar: 8
+        start_price: 21.5
+        end_bar: 13
+        end_price: 41.5
+        label: "+110% Thrust (6 Wks)"
+        label_dy: -16
+      - type: vcp_bracket
+        start_bar: 14
+        end_bar: 17
+        high_price: 42.0
+        low_price: 38.5
+        label: "-8.3% Flag"
+      - type: hline
+        price: 38.50
+        start_bar: 14
+        end_bar: 22
+        style: dotted
+        tone: secondary
+        label: "Flag Low Stop $38.50"
+        label_pos: right
+        label_dy: 12
+      - type: callout
+        bar: 18
+        price: 43.2
+        dx_bars: -3.5
+        dy_px: -34
+        text: "Buy Stop $42.00\n(Half-Size Starter)"
+    volume:
+      enabled: true
+      height: 108
+      unit: millions
+      adv_period: 10
+      bar_highlights:
+        - bar: 18
+          style: bold
+      annotations:
+        - type: trend_arrow
+          start_bar: 14
+          start_price: 1800000
+          end_bar: 17
+          end_price: 500000
+          label: "Dry Flag Vol"
+          label_dy: -14

@@ -66,6 +66,11 @@ During Stage 2, stocks pause every few months in 5-to-26-week **re-accumulation 
     3. **Stage 2 (Bases 2–3):** APEX pauses at **\$60–\$66** (Base 2) and **\$78–\$86** (Base 3) above its rising 30-week SMA as you trail stops beneath each higher low and the SMA.
     4. **Stage 3 (Base 4 Churn) → Stage 4:** At **\$100–\$114**, earnings look terrific, yet APEX whips violently on heavy volume as the 30-week SMA flattens at \$103.00. You raise your stop to **\$99.80** (above the flat SMA, under range support) and exit when \$100 cracks—avoiding the Stage 4 slide to \$58.00.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Four-Stage Cycle and Base Counting](../assets/charts/ch02_four_stages_base_counting.svg){ loading=lazy }
+  <figcaption><strong>Figure 2.1 — Four-Stage Cycle &amp; Base Counting:</strong> Weekly HLC chart tracing APEX from Stage 4 through Stage 1 accumulation (\$38–\$46), Stage 2 Bases 1–3 above the rising 30-week SMA, and Stage 3 Base 4 churn before breakdown. Click to expand.</figcaption>
+</figure>
+
 ---
 
 ### 2. Inside the Trading Range: Wyckoff Phases A–E as a Functional State Machine
@@ -110,6 +115,11 @@ To reverse a freight train, five physical steps occur in order: apply the brakes
 
     - **Scenario A — Genuine Accumulation & `BUEC`:** KOVA dips under \$38.00 to **\$36.20** (**4.7%** undercut), reverses to close at **\$38.40** (**Spring**), and drifts to **\$38.30** on a tight **ID/NR4 Hinge** with 40% lower volume (**Secondary Test**). Next week, KOVA breaks **\$46.00** on **2.3× volume** closing at **\$47.50** (**`SOSbar` / `JAC`**), then calmly retests **\$46.10** on light volume (**`BUEC`**) before doubling.
     - **Scenario B — Failed Accumulation:** Same **\$36.20** Spring and **\$47.20** pop—*but* on the **`BUEC`** retest at **\$46.00**, heavy red bars slice straight back through **\$45.00** to **\$40.00** on surging volume. Under Villahermosa's **Failed Accumulation** rule, larger sellers overwhelmed the `BUEC`. Exit immediately.
+
+<figure class="ctp-chart" markdown>
+  ![KOVA Wyckoff Phases A-E Spring and BUEC](../assets/charts/ch02_wyckoff_spring_buec.svg){ loading=lazy }
+  <figcaption><strong>Figure 2.2 — Wyckoff Phases A–E (Spring &amp; BUEC):</strong> Phase A stops the slide (`SC` + `AR` + `ST`), Phase C undercuts \$38.00 to \$36.20 (`Spring` + dry `ID/NR4 ST`), and Phase D breaks the \$46.00 Creek (`SOSbar`) with a calm `BUEC` retest. Click to expand.</figcaption>
+</figure>
 
 ---
 

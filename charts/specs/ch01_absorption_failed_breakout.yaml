@@ -1,0 +1,129 @@
+id: ch01_absorption_failed_breakout
+title: "NOVA Biotech (NOVA) — Absorption & Failed Breakout"
+stat_badge: "1. Exhaustion → 2. Absorption → 3. Initiative"
+caption: "Passive institutional Iceberg supply absorbs aggressive breakout buyers at $55.00 (heavy volume, stalling narrow bars) before sellers hit the bid to $51.50."
+layout: single
+width: 920
+
+panels:
+  - symbol: NOVA
+    timeframe: Daily
+    bar_style: ohlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 50.2
+    y_max: 56.5
+    price_height: 330
+    data:
+      source: synthetic
+      seed: 1102
+      start_date: "2024-04-01"
+      freq: daily
+      warmup_bars: 30
+      start_price: 51.0
+      segments:
+        - type: trend
+          bars: 18
+          target_price: 54.6
+          volatility: 0.011
+          wave_amp: 0.008
+          vol_base: 850000
+          vol_end: 1150000
+        - type: bar
+          open: 54.6
+          high: 55.35
+          low: 54.5
+          close: 55.10
+          volume: 1850000
+        - type: bar
+          open: 55.12
+          high: 55.28
+          low: 54.92
+          close: 55.02
+          volume: 2550000
+        - type: bar
+          open: 55.05
+          high: 55.20
+          low: 54.88
+          close: 54.94
+          volume: 2700000
+        - type: bar
+          open: 54.90
+          high: 55.00
+          low: 53.05
+          close: 53.20
+          volume: 2350000
+        - type: bar
+          open: 53.15
+          high: 53.30
+          low: 51.35
+          close: 51.50
+          volume: 2150000
+        - type: trend
+          bars: 8
+          target_price: 51.8
+          volatility: 0.010
+          vol_base: 1050000
+          vol_end: 850000
+    overlays:
+      - type: sma
+        period: 20
+        label: "SMA(20)"
+        tone: secondary
+        width: 1.4
+    bar_highlights:
+      - bar: 19
+        style: bold
+      - bar: 20
+        style: bold
+    annotations:
+      - type: hline
+        price: 55.00
+        start_bar: 8
+        end_bar: 26
+        style: dashed
+        label: "Resistance $55.00 (Iceberg Supply)"
+        label_pos: left
+        label_dy: -6
+      - type: ellipse
+        bar: 19.5
+        price: 55.05
+        rx_bars: 2.2
+        ry_pct: 0.015
+      - type: callout
+        bar: 18
+        price: 55.35
+        dx_bars: -5.5
+        dy_px: -22
+        text: "1. Breakout Exhaustion ($55.10)"
+      - type: callout
+        bar: 20
+        price: 55.22
+        dx_bars: 3.5
+        dy_px: -24
+        anchor: start
+        text: "2. Passive Absorption\n(Giant Vol, Zero Progress)"
+      - type: callout
+        bar: 22
+        price: 52.10
+        dx_bars: -5.5
+        dy_px: 26
+        text: "3. Selling Initiative\n(Flush to $51.50)"
+    volume:
+      enabled: true
+      height: 112
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 19
+          style: bold
+        - bar: 20
+          style: bold
+      annotations:
+        - type: callout
+          bar: 20
+          price: 2700000
+          dx_bars: -5.5
+          dy_px: -18
+          size: 10.5
+          text: "500k Iceberg Absorption Spike"

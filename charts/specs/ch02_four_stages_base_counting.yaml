@@ -1,0 +1,169 @@
+id: ch02_four_stages_base_counting
+title: "APEX (APEX) — Four-Stage Cycle & Base Counting"
+stat_badge: "Stage 4 → Stage 1 → Bases 1–3 → Stage 3 → 4"
+caption: "Complete Weinstein/Minervini lifecycle: accumulate zero shares in Stage 4/1, ride Base 1–3 above the rising 30-week SMA, and exit on Stage 3 Base 4 churn."
+layout: single
+width: 920
+
+panels:
+  - symbol: APEX
+    timeframe: Weekly
+    bar_style: hlc
+    scale: log
+    y_axis_label: "Price (log)"
+    y_min: 33.0
+    y_max: 132.0
+    price_height: 350
+    data:
+      source: synthetic
+      seed: 2201
+      start_date: "2023-01-06"
+      freq: weekly
+      warmup_bars: 35
+      start_price: 78.0
+      segments:
+        - type: trend
+          bars: 14
+          target_price: 40.5
+          volatility: 0.032
+          wave_amp: 0.020
+          vol_base: 1100000
+          vol_end: 1450000
+        - type: range_box
+          bars: 20
+          low_price: 38.0
+          high_price: 46.0
+          end_price: 45.4
+          volatility: 0.022
+          cycles: 2.2
+          vol_base: 720000
+          vol_end: 480000
+        - type: bar
+          open: 45.6
+          high: 49.4
+          low: 45.5
+          close: 48.8
+          volume: 1950000
+        - type: pullback_rally
+          bars: 12
+          low_price: 46.2
+          end_price: 64.5
+          turn_at: 0.25
+          vol_pullback: 680000
+          vol_rally: 1550000
+        - type: range_box
+          bars: 8
+          low_price: 60.0
+          high_price: 66.0
+          end_price: 65.8
+          volatility: 0.018
+          vol_base: 820000
+          vol_end: 580000
+        - type: trend
+          bars: 9
+          target_price: 85.0
+          volatility: 0.024
+          wave_amp: 0.015
+          vol_base: 1450000
+          vol_end: 1550000
+        - type: range_box
+          bars: 8
+          low_price: 78.0
+          high_price: 86.0
+          end_price: 85.6
+          volatility: 0.019
+          vol_base: 860000
+          vol_end: 650000
+        - type: trend
+          bars: 10
+          target_price: 111.0
+          volatility: 0.028
+          vol_base: 1550000
+          vol_end: 1850000
+        - type: range_box
+          bars: 11
+          low_price: 100.0
+          high_price: 114.0
+          end_price: 101.2
+          volatility: 0.036
+          cycles: 2.5
+          vol_base: 1950000
+          vol_end: 2100000
+        - type: trend
+          bars: 13
+          target_price: 58.0
+          volatility: 0.038
+          vol_base: 1750000
+          vol_end: 1200000
+    overlays:
+      - type: sma
+        period: 30
+        label: "SMA(30-wk)"
+        tone: primary
+        width: 1.7
+    bar_highlights:
+      - bar: 34
+        style: bold
+    annotations:
+      - type: event_tag
+        bar: 7
+        price: 56.0
+        pos: above
+        label: "Stage 4"
+      - type: hline
+        price: 46.00
+        start_bar: 14
+        end_bar: 39
+        style: dashed
+        label: "Base 1 Pivot $46.00"
+        label_pos: left
+        label_dy: -6
+      - type: event_tag
+        bar: 23
+        price: 36.8
+        pos: below
+        label: "Stage 1 (Accumulation)"
+      - type: callout
+        bar: 34
+        price: 48.2
+        dx_bars: 4.5
+        dy_px: 38
+        anchor: start
+        text: "Base 1 Break $46.20\n+ Calm Retest"
+      - type: event_tag
+        bar: 50
+        price: 67.5
+        pos: above
+        label: "Base 2"
+      - type: event_tag
+        bar: 67
+        price: 87.5
+        pos: above
+        label: "Base 3"
+      - type: hline
+        price: 100.00
+        start_bar: 80
+        end_bar: 94
+        style: dashed
+        label: "Stage 3 Support $100"
+        label_pos: left
+        label_dy: 12
+      - type: callout
+        bar: 86
+        price: 114.0
+        dx_bars: -6.5
+        dy_px: -22
+        text: "Stage 3 (Base 4 Churn)\n30-wk SMA Flattening"
+      - type: event_tag
+        bar: 98
+        price: 72.0
+        pos: above
+        label: "Stage 4"
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 10
+      bar_highlights:
+        - bar: 34
+          style: bold

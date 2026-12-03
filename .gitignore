@@ -22,6 +22,9 @@ __pycache__/
 # MkDocs build output
 site/
 
+# Local chart visual review contact sheet
+charts/gallery.html
+
 # OS / Editor files
 .DS_Store
 Thumbs.db

@@ -57,6 +57,11 @@ flowchart TD
     - **TURN (Tier 2 — Turnaround at \$32.00):** Under a new CEO, the last two quarters surge `+115%` and `+160%` YoY, lifting trailing 12-month EPS to \$4.00 (matching its multi-year peak) as net margins jump from `3%` to `11%`. **Action:** Tradeable on Base 1–2 breakout while watching margins closely.
     - **VOLT (Tier 3 — Power Play at \$42.00):** Current quarterly EPS is -\$0.05, failing O'Neil's annual check. After a patent win, VOLT blasts from **\$20.00 to \$42.00 (+110%) in 6 weeks** on record volume, then holds between **\$38.50 and \$42.00 (8.3% pullback)** for 4 weeks. **Action:** Power Play—buy the \$42.00 breakout with a stop below \$38.50 and **half-sized starter risk**.
 
+<figure class="ctp-chart" markdown>
+  ![VOLT Power Play High Tight Flag](../assets/charts/ch04_power_play_high_tight_flag.svg){ loading=lazy }
+  <figcaption><strong>Figure 4.1 — Power Play (High Tight Flag):</strong> Weekly HLC plot showing VOLT doubling (+110%) in six weeks on massive volume, coiling in a tight 4-week 8.3% flag (\$38.50–\$42.00) as volume dries up, and clearing \$42.00. Click to expand.</figcaption>
+</figure>
+
 | Criterion | O'Neil (CAN SLIM®) | Minervini (SEPA® 2013 / 2017) | Unified Desk Standard |
 |---|---|---|---|
 | **Screening Order** | Fundamentals (`C`/`A`/EPS) $\to$ Chart | Stage 2 Trend Template $\to$ Fundamentals | **Parallel Dual Screens $\to$ Intersection** |
@@ -90,6 +95,11 @@ O'Neil found that **75% of historic winners averaged over +70% YoY EPS growth be
     - **Most Recent Quarter:** EPS **`+56%`** (\$0.78 vs. \$0.50 est.) | Sales **`+38%`** | Net Margin **`14.8%`**
 
     That `-5% -> +10% -> +28% -> +56%` sequence with accelerating sales and expanding margins is a textbook **Code 33**. Over the next 30 days, analysts lift full-year estimates by **+12%** (clearing our $+5\%$ bar). Even if you miss the initial gap from \$50.00 to \$56.00, **Post-Earnings Drift** lets you board on the first tight pullback or [Buyable Gap-Up](07-high-probability-entries.md#framework-synthesis) hold near \$54.50–\$56.00.
+
+<figure class="ctp-chart" markdown>
+  ![MEDX Code 33 Earnings Gap and Post-Earnings Drift](../assets/charts/ch04_code33_post_earnings_drift.svg){ loading=lazy }
+  <figcaption><strong>Figure 4.2 — Code 33 Catalyst &amp; Post-Earnings Drift:</strong> MEDX gaps from a 10-week Stage 2 base (\$50.00) to \$56.00 on heavy volume and holds a tight \$54.50–\$56.00 shelf as institutional accumulation drives Post-Earnings Drift higher. Click to expand.</figcaption>
+</figure>
 
 ---
 

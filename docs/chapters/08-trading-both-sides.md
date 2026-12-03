@@ -44,6 +44,11 @@ Imagine a highway tollbooth where double the usual trucks pull onto the exit ram
 
     **Daily/Weekly Action:** Swing **traders** sell **100%** (e.g., 200 of 200 shares) into the climax or Railroad Tracks (`Weinstein` & `O'Neil`). **Investors** sell **half** (100 shares) into Stage 3 euphoria and place a stop under support (\$118), exiting completely if price lives below the 10-week MA for 8–9 weeks or enters Stage 4.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Climax Top Exhaustion Gap and Railroad Tracks](../assets/charts/ch08_climax_top_railroad_tracks.svg){ loading=lazy }
+  <figcaption><strong>Figure 8.1 — Climax Top &amp; Railroad Tracks:</strong> Breaking out of a loose 4th-stage base at \$100, APEX surges +40% to \$140 on a \$134 → \$140 Exhaustion Gap and record volume before printing \$139 → \$127 Railroad Tracks. Click to expand.</figcaption>
+</figure>
+
 ??? info "Show the Math: Distribution Day Filters & Short Interest Ratio (SIR)"
     Let $C_t, H_t, L_t, V_t$ be today's close, high, low, and volume, and $C_{t-1}, V_{t-1}$ be yesterday's close and volume. Both methods require $V_t > V_{t-1}$ (filtering options-expiration spikes unless wide and down):
 
@@ -132,6 +137,11 @@ Bear markets snap upward fiercely, so every short needs a pre-set target and mec
     1. **Swing Rule Target:** $\$100 - \$80 = \$20$ height; $\$80 - \$20 =$ **\$60.00 target**.
     2. **Entry & Initial Stop:** Short **200 shares at \$79.50** (stop-limit, \$0.50 buffer) with a GTC buy-stop at **\$84.10** (5.8% above entry, clearing \$84; risk \$920).
     3. **Trail & Scale:** IRON drops to \$68, bounces **10%** to \$74.80 (below the \$80 neckline and declining 30-wk MA), and breaks \$68—lower buy-stop to **\$75.10**. At **\$61.00** near target, **cover half (100 shares)** for **+\$18.50/share (+23%)**, trailing the remaining 100 shares via the 20-DMA / 3-touch downtrend line until stopped at **\$63.10**.
+
+<figure class="ctp-chart" markdown>
+  ![IRON Head and Shoulders Top and Downside Swing Rule](../assets/charts/ch08_lsfb_hs_short_setup.svg){ loading=lazy }
+  <figcaption><strong>Figure 8.2 — Head &amp; Shoulders Top &amp; Downside Swing Rule:</strong> Light-volume Right Shoulder (\$90) fails beneath the 30-week SMA; breaking the \$80.00 neckline projects a \$20.00 drop to the \$60.00 Swing Rule target as buy-stops ratchet lower. Click to expand.</figcaption>
+</figure>
 
 ??? info "Show the Math: Weinstein's Downside Swing Rule"
     Let $P_{\text{peak}}$ be the Stage 3 peak, $P_{\text{low}}$ the support/neckline floor, and $P_{\text{breakdown}}$ the breakdown price:

@@ -132,6 +132,11 @@ flowchart TD
     2. **Failed Breakout & 80% Value-Area Rule (Reversion):** Instead, suppose ACME spikes to \$52.80, stalls, and slips back below \$52.00—spending two half-hour bars (and closing) at \$51.50. Under Dalton's **80% Value-Area Rule**, price accepted back inside prior value tends to traverse to the opposite edge, especially across narrow Value Areas aligned with the trend. **Action:** Cut longs; look for **\$50.00 (VPOC)** and **\$48.00 (VAL)**.
     3. **Failed Reversion at VPOC:** At \$50.00 VPOC, buyers aggressively reclaim \$52.00. Under Villahermosa's **Failed Reversion Principle**, the drop to \$48.00 is canceled and breakout continuation resumes.
 
+<figure class="ctp-chart" markdown>
+  ![ACME Balance Breakout and Value Area Volume Profile](../assets/charts/ch01_balance_breakout_value_area.svg){ loading=lazy }
+  <figcaption><strong>Figure 1.1 — Balance Breakout &amp; Value Area Edge:</strong> Docked horizontal Volume Profile maps the four-week balance box (\$48.00 VAL – \$52.00 VAH) and \$50.00 VPOC before the earnings gap holds its \$52.00 VAH retest. Click to expand.</figcaption>
+</figure>
+
 ---
 
 ### 4. Institutional Liquidity, 1:1 Matching & Why "More Buyers Than Sellers" Is a Myth
@@ -153,6 +158,11 @@ In major indexes like the S&P 500, **over 90% of volume is institutional**—spl
     3. **Initiative:** Sellers hit the `BID` aggressively (tripping stops below \$54.80), flushing NOVA to \$51.50 in two days.
 
     Thousands of buyers showed up at \$55.00—yet NOVA collapsed because **passive institutional supply absorbed demand** before flipping into **aggressive selling initiative**.
+
+<figure class="ctp-chart" markdown>
+  ![NOVA Institutional Absorption and Failed Breakout](../assets/charts/ch01_absorption_failed_breakout.svg){ loading=lazy }
+  <figcaption><strong>Figure 1.2 — Institutional Absorption &amp; Failed Breakout:</strong> Exhausted breakout buyers hit passive Iceberg sell limits at \$55.00 (giant volume on narrow bars) before sellers hit the bid down to \$51.50. Click to expand.</figcaption>
+</figure>
 
 ??? info "Under the Hood: Order Book Opacity, Spoofing, Icebergs & Diagonal Footprint Imbalances"
     Villahermosa highlights **The Order Flow Problem** for intraday tape readers:

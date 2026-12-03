@@ -59,6 +59,11 @@ Stocks below a falling 200-day SMA turn into **"serial gappers"**—Stage 4 lose
     - **Position Size:** $\$150 \div \$2.20 = \mathbf{68\text{ shares}}$ (\$3,413.60 value, 34.1% of equity—under the 50% cap and 10% max stop).
     - **Validation:** APEX rallies to \$52.40, pulls back quietly to \$50.40 for four days, and blasts to \$54.00 on heavy volume—textbook **Tennis Ball** action.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Stage 2 Weekly VCP Pivot Setup](../assets/charts/ch07_vcp_pivot_entry.svg){ loading=lazy }
+  <figcaption><strong>Figure 7.1 — Stage 2 Weekly VCP Pivot Entry:</strong> Progressive contractions (-28% → -14% → -4%) tighten beneath the \$50.20 pivot on drying volume before breaking out above a \$48.00 structural stop (-4.4%). Click to expand.</figcaption>
+</figure>
+
 ??? info "Show the Math: Backing into Risk & Position Sizing"
     Minervini risks **$1.25\%$–$2.50\%$** of equity per trade ($r_{\%}$), caps initial stops at **$\le 10\%$** (targeting **$5\%$–$6\%$** average losses), limits any position to **$\le 50\%$** of equity (optimal **$20\%$–$25\%$** across 10–12 stocks, or **5%–10%** starters):
 
@@ -103,6 +108,11 @@ Trail Pocket Pivots and BGUs via the **Seven-Week Rule** (a **violation** means 
     2. **Buyable Gap-Up:** Three weeks later, earnings gap NOVA from \$65.00 to **\$70.00**. With $\text{ATR}_{40} = \$2.40$, the \$5.00 gap is **$2.08 \times \text{ATR}_{40}$**, and volume hits **2,400,000 shares** ($2.4\times$ ADV). After printing a gap-day low of **\$68.50**, you add at **\$70.00** with a **\$68.40** stop (2.3% risk).
     3. **Seven-Week Exit:** NOVA rides its 10-day SMA for nine straight weeks ($>7$ weeks), triggering a clean exit when it closes under the 10-day SMA and breaks that bar's low.
 
+<figure class="ctp-chart" markdown>
+  ![NOVA Pocket Pivot and Buyable Gap-Up](../assets/charts/ch07_pocket_pivot_bgu.svg){ loading=lazy }
+  <figcaption><strong>Figure 7.2 — Pocket Pivot &amp; Buyable Gap-Up (BGU):</strong> The solid 1.18M-share Pocket Pivot off the 10-day SMA exceeds the largest prior 10-day down-volume bar (820k hollow bar), followed three weeks later by an earnings BGU (\$70.00) with a \$68.40 low stop. Click to expand.</figcaption>
+</figure>
+
 ??? info "Show the Math: Pocket Pivot Volume & BGU Qualification"
     **1. Pocket Pivot:** For up-close day $t$ starting at/below the 10-day or 50-day SMA (above 50-day SMA overall):
 
@@ -143,6 +153,11 @@ Rubén Villahermosa Chaves (*Wyckoff 2.0*) bans passive **Buy Limit** orders on 
     - **Monday (Spring):** METL flushes to **\$43.80** on $2.2\times$ ADV, tripping stops, then snaps back to close at **\$45.40**.
     - **Thursday (Secondary Test):** Skipping a blind Buy Limit at \$44.50, you watch METL drift quietly to **\$44.60** on 45% below-average volume—rejecting the LVN.
     - **Friday (`SOSbar` Trigger):** METL surges from \$44.80 to close at **\$47.10** on $1.8\times$ ADV. Your **Buy Stop at \$47.20** enters a **starter $0.5\times$ tranche** with a stop at **\$44.30** behind the `SOSbar` and \$44.50 LVN, saving $0.5\times$ for the \$52.00 `BUEC` breakout.
+
+<figure class="ctp-chart" markdown>
+  ![METL Wyckoff Spring and Docked Volume Profile](../assets/charts/ch07_wyckoff_spring_volume_profile.svg){ loading=lazy }
+  <figcaption><strong>Figure 7.3 — Wyckoff Spring, Secondary Test &amp; SOSbar Buy-Stop:</strong> Docked horizontal Volume Profile maps the \$45.00–\$52.00 Value Area and LVN air pocket shielding the \$44.30 stop behind the \$47.20 `SOSbar` trigger and \$52.00 `BUEC`. Click to expand.</figcaption>
+</figure>
 
 ??? info "Under the Hood: Wyckoff 2.0 Footprint Turning & Continuation Patterns"
     Intraday tape readers can refine daily zones on **Volume Ladder / Footprint** charts—subordinate to daily/weekly structure:

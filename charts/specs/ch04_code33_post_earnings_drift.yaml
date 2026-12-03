@@ -1,0 +1,109 @@
+id: ch04_code33_post_earnings_drift
+title: "MEDX Devices (MEDX) — Code 33 Catalyst & Post-Earnings Drift"
+stat_badge: "EPS +56% · Sales +38% · Margin 14.8%"
+caption: "After a 10-week Stage 2 base below $50.00, Code 33 earnings gap MEDX to $56.00; institutional estimate upgrades drive Post-Earnings Drift above $54.50–$56.00."
+layout: single
+width: 920
+
+panels:
+  - symbol: MEDX
+    timeframe: Daily
+    bar_style: ohlc
+    scale: log
+    y_axis_label: "Price (log)"
+    y_min: 39.0
+    y_max: 72.0
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 4402
+      start_date: "2024-02-01"
+      freq: daily
+      warmup_bars: 120
+      start_price: 42.0
+      segments:
+        - type: trend
+          bars: 15
+          target_price: 50.0
+          volatility: 0.015
+          vol_base: 900000
+          vol_end: 1250000
+        - type: contraction
+          bars: 26
+          high_price: 50.0
+          low_price: 44.2
+          end_price: 49.6
+          trough_at: 0.42
+          vol_start: 1100000
+          vol_end: 580000
+        - type: bar
+          open: 55.2
+          high: 56.6
+          low: 54.6
+          close: 56.0
+          volume: 2750000
+        - type: range_box
+          bars: 9
+          low_price: 54.5
+          high_price: 56.2
+          end_price: 56.1
+          volatility: 0.009
+          vol_base: 820000
+          vol_end: 650000
+        - type: trend
+          bars: 18
+          target_price: 68.5
+          volatility: 0.014
+          wave_amp: 0.008
+          vol_base: 1450000
+          vol_end: 1550000
+    overlays:
+      - type: sma
+        period: 10
+        label: "SMA(10)"
+        tone: secondary
+        width: 1.3
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: primary
+        width: 1.5
+      - type: sma
+        period: 200
+        label: "SMA(200)"
+        tone: tertiary
+        style: dashed
+        width: 1.4
+    bar_highlights:
+      - bar: 41
+        style: bold
+    annotations:
+      - type: hline
+        price: 50.00
+        start_bar: 15
+        end_bar: 43
+        style: dashed
+        label: "10-Wk Base Pivot $50.00"
+        label_pos: left
+        label_dy: -6
+      - type: callout
+        bar: 41
+        price: 56.6
+        dx_bars: -6.5
+        dy_px: -34
+        text: "Code 33 Earnings Gap\n($50 → $56 on 2.8x Vol)"
+      - type: ellipse
+        bar: 46
+        price: 55.4
+        rx_bars: 5.5
+        ry_pct: 0.035
+        label: "Post-Earnings Drift Hold ($54.50–$56)"
+        label_pos: below
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 50
+      bar_highlights:
+        - bar: 41
+          style: bold

@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 569" width="920" height="569" role="img" aria-label="APEX (APEX) — Climax Top &amp; Railroad Tracks">
+<title>APEX (APEX) — Climax Top &amp; Railroad Tracks</title>
+<defs>
+  <marker id="arrow-ch08_climax_top_railroad_tracks" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E03E1A" />
+  </marker>
+  <marker id="arrow-sec-ch08_climax_top_railroad_tracks" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#C93514" />
+  </marker>
+  <clipPath id="clip-price-0"><rect x="18.0" y="66.0" width="830.0" height="340.0" /></clipPath>
+  <clipPath id="clip-vol-0"><rect x="18.0" y="428.0" width="830.0" height="110.0" /></clipPath>
+</defs>
+<rect x="0" y="0" width="920" height="569" fill="#FCFBF8" />
+<text x="18.0" y="31.0" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#141210">APEX (APEX) — Climax Top &amp; Railroad Tracks</text>
+<text x="848.0" y="31.0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5E574E">+40% Blow-Off → Exhaustion Gap → Reversal</text>
+<rect x="18.0" y="44.0" width="830.0" height="22.0" fill="#EFEAE1" stroke="#B9B0A2" stroke-width="1" />
+<text x="26.0" y="58.5" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#141210">APEX Weekly</text>
+<line x1="107.9" y1="55.0" x2="117.9" y2="55.0" stroke="#141210" stroke-width="2.4" />
+<text x="129.9" y="58.5" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#5E574E">SMA(10-wk)</text>
+<line x1="199.9" y1="55.0" x2="211.9" y2="55.0" stroke="#5E574E" stroke-width="1.8" />
+<text x="221.9" y="58.5" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#5E574E">SMA(40-wk)</text>
+<line x1="291.9" y1="55.0" x2="303.9" y2="55.0" stroke="#141210" stroke-width="1.8" />
+<text x="840.0" y="58.5" text-anchor="end" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">10/25/24</text>
+<rect x="18.0" y="66.0" width="830.0" height="340.0" fill="#FFFFFF" />
+<line x1="18.0" y1="383.5" x2="848.0" y2="383.5" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="334.2" x2="848.0" y2="334.2" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="292.6" x2="848.0" y2="292.6" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="256.5" x2="848.0" y2="256.5" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="224.7" x2="848.0" y2="224.7" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="196.3" x2="848.0" y2="196.3" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="170.5" x2="848.0" y2="170.5" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="125.4" x2="848.0" y2="125.4" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="86.8" x2="848.0" y2="86.8" stroke="#E6E0D5" stroke-width="1" />
+<line x1="28.7" y1="66.0" x2="28.7" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="105.7" y1="66.0" x2="105.7" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="182.7" y1="66.0" x2="182.7" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="279.0" y1="66.0" x2="279.0" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="356.0" y1="66.0" x2="356.0" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="452.3" y1="66.0" x2="452.3" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="529.3" y1="66.0" x2="529.3" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="606.3" y1="66.0" x2="606.3" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="702.5" y1="66.0" x2="702.5" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="779.5" y1="66.0" x2="779.5" y2="406.0" stroke="#E6E0D5" stroke-width="1" />
+<g clip-path="url(#clip-price-0)">
+<polyline points="28.7,388.0 48.0,384.3 67.2,380.6 86.5,377.1 105.7,372.9 125.0,367.7 144.2,362.1 163.5,356.2 182.7,348.7 202.0,340.9 221.2,333.5 240.5,327.0 259.7,319.5 279.0,312.0 298.2,304.2 317.5,295.9 336.7,287.8 356.0,280.1 375.2,273.3 394.5,266.2 413.7,258.6 433.0,251.1 452.3,243.4 471.5,235.3 490.8,228.7 510.0,222.4 529.3,218.7 548.5,216.4 567.8,213.8 587.0,210.7 606.3,208.2 625.5,206.0 644.8,202.4 664.0,198.0 683.3,190.9 702.5,180.6 721.8,172.4 741.0,163.8 760.3,156.2 779.5,151.2 798.8,147.2 818.0,144.0 837.3,143.3" fill="none" stroke="#5E574E" stroke-width="1.4" />
+<polyline points="28.7,406.6 48.0,404.7 67.2,402.8 86.5,400.9 105.7,398.8 125.0,396.6 144.2,394.1 163.5,391.4 182.7,388.3 202.0,385.0 221.2,381.8 240.5,378.6 259.7,374.8 279.0,371.1 298.2,367.0 317.5,362.7 336.7,358.1 356.0,353.5 375.2,348.9 394.5,344.1 413.7,339.1 433.0,333.8 452.3,328.3 471.5,322.8 490.8,317.3 510.0,311.8 529.3,307.0 548.5,302.8 567.8,298.1 587.0,293.2 606.3,288.4 625.5,283.5 644.8,277.9 664.0,272.0 683.3,265.3 702.5,257.5 721.8,251.0 741.0,244.8 760.3,238.8 779.5,233.3 798.8,228.4 818.0,223.9 837.3,219.7" fill="none" stroke="#141210" stroke-width="1.6" />
+<line x1="28.7" y1="375.2" x2="28.7" y2="388.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="28.7" y1="375.4" x2="34.2" y2="375.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="23.2" y1="384.9" x2="28.7" y2="384.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="48.0" y1="355.2" x2="48.0" y2="375.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="48.0" y1="359.7" x2="53.5" y2="359.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="42.5" y1="374.0" x2="48.0" y2="374.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="67.2" y1="355.1" x2="67.2" y2="359.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="67.2" y1="358.1" x2="72.7" y2="358.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="61.7" y1="359.2" x2="67.2" y2="359.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="86.5" y1="355.2" x2="86.5" y2="361.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="86.5" y1="358.0" x2="92.0" y2="358.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="81.0" y1="357.2" x2="86.5" y2="357.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="105.7" y1="346.7" x2="105.7" y2="357.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="105.7" y1="348.5" x2="111.2" y2="348.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="100.2" y1="356.3" x2="105.7" y2="356.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="125.0" y1="341.6" x2="125.0" y2="351.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="125.0" y1="342.4" x2="130.5" y2="342.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="119.5" y1="348.9" x2="125.0" y2="348.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="144.2" y1="332.5" x2="144.2" y2="343.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="144.2" y1="332.8" x2="149.7" y2="332.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="138.7" y1="343.1" x2="144.2" y2="343.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="163.5" y1="324.0" x2="163.5" y2="336.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="163.5" y1="327.1" x2="169.0" y2="327.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="158.0" y1="331.8" x2="163.5" y2="331.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="182.7" y1="305.9" x2="182.7" y2="329.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="182.7" y1="309.8" x2="188.2" y2="309.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="177.2" y1="327.0" x2="182.7" y2="327.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="202.0" y1="302.7" x2="202.0" y2="309.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="202.0" y1="305.5" x2="207.5" y2="305.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="196.5" y1="309.2" x2="202.0" y2="309.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="221.2" y1="301.1" x2="221.2" y2="310.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="221.2" y1="301.5" x2="226.7" y2="301.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="215.7" y1="306.1" x2="221.2" y2="306.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="240.5" y1="292.5" x2="240.5" y2="303.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="240.5" y1="296.0" x2="246.0" y2="296.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="235.0" y1="300.6" x2="240.5" y2="300.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="259.7" y1="282.1" x2="259.7" y2="295.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="259.7" y1="283.8" x2="265.2" y2="283.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="254.2" y1="294.2" x2="259.7" y2="294.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="279.0" y1="280.3" x2="279.0" y2="287.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="279.0" y1="282.3" x2="284.5" y2="282.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="273.5" y1="285.6" x2="279.0" y2="285.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="298.2" y1="267.9" x2="298.2" y2="287.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="298.2" y1="270.1" x2="303.7" y2="270.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="292.7" y1="284.3" x2="298.2" y2="284.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="317.5" y1="258.8" x2="317.5" y2="273.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="317.5" y1="259.5" x2="323.0" y2="259.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="312.0" y1="271.4" x2="317.5" y2="271.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="336.7" y1="250.9" x2="336.7" y2="262.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="336.7" y1="251.8" x2="342.2" y2="251.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="331.2" y1="259.2" x2="336.7" y2="259.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="356.0" y1="247.8" x2="356.0" y2="254.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="356.0" y1="249.0" x2="361.5" y2="249.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="350.5" y1="252.3" x2="356.0" y2="252.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="375.2" y1="240.8" x2="375.2" y2="251.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="375.2" y1="242.8" x2="380.7" y2="242.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="369.7" y1="249.4" x2="375.2" y2="249.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="394.5" y1="231.7" x2="394.5" y2="247.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="394.5" y1="234.7" x2="400.0" y2="234.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="389.0" y1="243.1" x2="394.5" y2="243.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="413.7" y1="221.2" x2="413.7" y2="236.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="413.7" y1="225.4" x2="419.2" y2="225.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="408.2" y1="235.7" x2="413.7" y2="235.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="433.0" y1="218.0" x2="433.0" y2="228.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="433.0" y1="219.9" x2="438.5" y2="219.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="427.5" y1="224.9" x2="433.0" y2="224.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="452.3" y1="201.2" x2="452.3" y2="223.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="452.3" y1="207.1" x2="457.8" y2="207.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="446.8" y1="219.7" x2="452.3" y2="219.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="471.5" y1="201.5" x2="471.5" y2="211.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="471.5" y1="201.7" x2="477.0" y2="201.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="466.0" y1="208.3" x2="471.5" y2="208.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="490.8" y1="200.0" x2="490.8" y2="207.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="490.8" y1="202.8" x2="496.3" y2="202.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="485.3" y1="203.4" x2="490.8" y2="203.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="510.0" y1="193.9" x2="510.0" y2="205.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="510.0" y1="196.3" x2="515.5" y2="196.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="504.5" y1="200.6" x2="510.0" y2="200.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="529.3" y1="193.9" x2="529.3" y2="217.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="529.3" y1="212.4" x2="534.8" y2="212.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="523.8" y1="195.2" x2="529.3" y2="195.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="548.5" y1="209.2" x2="548.5" y2="227.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="548.5" y1="225.2" x2="554.0" y2="225.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="543.0" y1="212.6" x2="548.5" y2="212.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="567.8" y1="214.7" x2="567.8" y2="226.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="567.8" y1="215.1" x2="573.3" y2="215.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="562.3" y1="225.1" x2="567.8" y2="225.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="587.0" y1="200.6" x2="587.0" y2="215.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="587.0" y1="202.5" x2="592.5" y2="202.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="581.5" y1="214.9" x2="587.0" y2="214.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="606.3" y1="200.0" x2="606.3" y2="207.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="606.3" y1="200.5" x2="611.8" y2="200.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="600.8" y1="202.1" x2="606.3" y2="202.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="625.5" y1="194.9" x2="625.5" y2="206.0" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="625.5" y1="197.4" x2="631.0" y2="197.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="620.0" y1="202.1" x2="625.5" y2="202.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="644.8" y1="171.8" x2="644.8" y2="201.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="644.8" y1="173.5" x2="650.3" y2="173.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="639.3" y1="198.9" x2="644.8" y2="198.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="664.0" y1="156.1" x2="664.0" y2="175.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="664.0" y1="160.6" x2="669.5" y2="160.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="658.5" y1="174.1" x2="664.0" y2="174.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="683.3" y1="135.4" x2="683.3" y2="159.9" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="683.3" y1="138.2" x2="688.8" y2="138.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="677.8" y1="158.7" x2="683.3" y2="158.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="702.5" y1="103.5" x2="702.5" y2="118.3" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="702.5" y1="105.8" x2="708.0" y2="105.8" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="697.0" y1="117.2" x2="702.5" y2="117.2" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="721.8" y1="105.8" x2="721.8" y2="132.8" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="721.8" y1="131.7" x2="727.3" y2="131.7" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="716.3" y1="107.4" x2="721.8" y2="107.4" stroke="#141210" stroke-width="3.40" stroke-linecap="butt" />
+<line x1="741.0" y1="127.5" x2="741.0" y2="139.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="741.0" y1="136.1" x2="746.5" y2="136.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="735.5" y1="131.4" x2="741.0" y2="131.4" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="760.3" y1="130.1" x2="760.3" y2="136.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="760.3" y1="135.1" x2="765.8" y2="135.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="754.8" y1="135.1" x2="760.3" y2="135.1" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="779.5" y1="131.8" x2="779.5" y2="148.5" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="779.5" y1="147.8" x2="785.0" y2="147.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="774.0" y1="134.3" x2="779.5" y2="134.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="798.8" y1="146.8" x2="798.8" y2="159.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="798.8" y1="156.2" x2="804.3" y2="156.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="793.3" y1="148.3" x2="798.8" y2="148.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="818.0" y1="154.9" x2="818.0" y2="165.8" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="818.0" y1="161.6" x2="823.5" y2="161.6" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="812.5" y1="156.7" x2="818.0" y2="156.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="837.3" y1="159.3" x2="837.3" y2="168.2" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="837.3" y1="165.7" x2="842.8" y2="165.7" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="831.8" y1="164.3" x2="837.3" y2="164.3" stroke="#141210" stroke-width="2.00" stroke-linecap="butt" />
+<line x1="490.8" y1="196.3" x2="664.0" y2="196.3" stroke="#E03E1A" stroke-width="1.3" stroke-dasharray="5 3.5" />
+<text x="496.8" y="190.3" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" font-style="normal" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round">4th-Stage Base $100</text><text x="496.8" y="190.3" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" font-style="normal" fill="#E03E1A">4th-Stage Base $100</text>
+<line x1="562.1" y1="93.0" x2="696.5" y2="104.0" stroke="#E03E1A" stroke-width="1.9" marker-end="url(#arrow-ch08_climax_top_railroad_tracks)" />
+<text x="555.1" y="89.5" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" font-style="italic" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round"><tspan x="555.1" dy="0">Exhaustion Gap ($134 → $140)</tspan><tspan x="555.1" dy="15.2">Climax Top (+90% &gt; 200-DMA)</tspan></text><text x="555.1" y="89.5" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" font-style="italic" fill="#E03E1A"><tspan x="555.1" dy="0">Exhaustion Gap ($134 → $140)</tspan><tspan x="555.1" dy="15.2">Climax Top (+90% &gt; 200-DMA)</tspan></text>
+<line x1="749.0" y1="192.7" x2="724.2" y2="137.7" stroke="#E03E1A" stroke-width="1.9" marker-end="url(#arrow-ch08_climax_top_railroad_tracks)" />
+<text x="750.6" y="210.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" font-style="italic" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round"><tspan x="750.6" dy="0">Railroad Tracks</tspan><tspan x="750.6" dy="15.2">($139 → $127) Exit!</tspan></text><text x="750.6" y="210.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" font-style="italic" fill="#E03E1A"><tspan x="750.6" dy="0">Railroad Tracks</tspan><tspan x="750.6" dy="15.2">($139 → $127) Exit!</tspan></text>
+<line x1="606.3" y1="151.6" x2="837.3" y2="151.6" stroke="#C93514" stroke-width="1.3" stroke-dasharray="2.5 3" />
+<text x="612.3" y="145.6" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" font-style="normal" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round">Stage 3 Support $118</text><text x="612.3" y="145.6" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" font-style="normal" fill="#C93514">Stage 3 Support $118</text>
+</g>
+<rect x="18.0" y="66.0" width="830.0" height="340.0" fill="none" stroke="#B9B0A2" stroke-width="1.1" />
+<text x="855.0" y="387.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">50</text>
+<text x="855.0" y="337.7" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">60</text>
+<text x="855.0" y="296.1" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">70</text>
+<text x="855.0" y="260.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">80</text>
+<text x="855.0" y="228.2" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">90</text>
+<text x="855.0" y="199.8" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">100</text>
+<text x="855.0" y="174.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">110</text>
+<text x="855.0" y="128.9" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">130</text>
+<text x="855.0" y="90.3" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">150</text>
+<text x="904.0" y="236.0" text-anchor="middle" transform="rotate(-90 904.0 236.0)" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#5E574E">Price (log)</text>
+<rect x="18.0" y="409.0" width="830.0" height="19.0" fill="#EFEAE1" stroke="#B9B0A2" stroke-width="1" />
+<text x="26.0" y="422.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#141210">Volume</text>
+<line x1="74.0" y1="418.5" x2="84.0" y2="418.5" stroke="#141210" stroke-width="2.4" />
+<text x="96.0" y="422.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#5E574E">ADV(10)</text>
+<line x1="145.1" y1="418.5" x2="156.1" y2="418.5" stroke="#5E574E" stroke-width="1.4" stroke-dasharray="4,2" />
+<rect x="18.0" y="428.0" width="830.0" height="110.0" fill="#FFFFFF" />
+<line x1="18.0" y1="510.5" x2="848.0" y2="510.5" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="483.0" x2="848.0" y2="483.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="455.5" x2="848.0" y2="455.5" stroke="#E6E0D5" stroke-width="1" />
+<line x1="18.0" y1="428.0" x2="848.0" y2="428.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="28.7" y1="428.0" x2="28.7" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="105.7" y1="428.0" x2="105.7" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="182.7" y1="428.0" x2="182.7" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="279.0" y1="428.0" x2="279.0" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="356.0" y1="428.0" x2="356.0" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="452.3" y1="428.0" x2="452.3" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="529.3" y1="428.0" x2="529.3" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="606.3" y1="428.0" x2="606.3" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="702.5" y1="428.0" x2="702.5" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<line x1="779.5" y1="428.0" x2="779.5" y2="538.0" stroke="#E6E0D5" stroke-width="1" />
+<g clip-path="url(#clip-vol-0)">
+<rect x="25.5" y="507.5" width="6.5" height="30.5" fill="#1C1917" />
+<rect x="44.7" y="498.6" width="6.5" height="39.4" fill="#1C1917" />
+<rect x="64.0" y="504.9" width="6.5" height="33.1" fill="#1C1917" />
+<rect x="83.2" y="514.1" width="6.5" height="23.9" fill="#1C1917" />
+<rect x="102.5" y="514.8" width="6.5" height="23.2" fill="#1C1917" />
+<rect x="121.7" y="514.7" width="6.5" height="23.3" fill="#1C1917" />
+<rect x="141.0" y="497.4" width="6.5" height="40.6" fill="#1C1917" />
+<rect x="160.2" y="496.0" width="6.5" height="42.0" fill="#1C1917" />
+<rect x="179.5" y="508.0" width="6.5" height="30.0" fill="#1C1917" />
+<rect x="198.7" y="503.8" width="6.5" height="34.2" fill="#1C1917" />
+<rect x="218.0" y="499.4" width="6.5" height="38.6" fill="#1C1917" />
+<rect x="237.2" y="506.7" width="6.5" height="31.3" fill="#1C1917" />
+<rect x="256.5" y="495.7" width="6.5" height="42.3" fill="#1C1917" />
+<rect x="275.7" y="515.4" width="6.5" height="22.6" fill="#1C1917" />
+<rect x="295.0" y="497.7" width="6.5" height="40.3" fill="#1C1917" />
+<rect x="314.2" y="503.1" width="6.5" height="34.9" fill="#1C1917" />
+<rect x="333.5" y="501.2" width="6.5" height="36.8" fill="#1C1917" />
+<rect x="352.7" y="510.8" width="6.5" height="27.2" fill="#1C1917" />
+<rect x="372.0" y="504.4" width="6.5" height="33.6" fill="#1C1917" />
+<rect x="391.2" y="494.8" width="6.5" height="43.2" fill="#1C1917" />
+<rect x="410.5" y="500.0" width="6.5" height="38.0" fill="#1C1917" />
+<rect x="429.8" y="493.6" width="6.5" height="44.4" fill="#1C1917" />
+<rect x="449.0" y="487.1" width="6.5" height="50.9" fill="#1C1917" />
+<rect x="468.3" y="490.4" width="6.5" height="47.6" fill="#1C1917" />
+<rect x="487.5" y="503.8" width="6.5" height="34.2" fill="#1C1917" />
+<rect x="506.8" y="499.5" width="6.5" height="38.5" fill="#1C1917" />
+<rect x="526.0" y="501.9" width="6.5" height="36.1" fill="#1C1917" />
+<rect x="545.3" y="502.8" width="6.5" height="35.2" fill="#1C1917" />
+<rect x="564.5" y="506.4" width="6.5" height="31.6" fill="#1C1917" />
+<rect x="583.8" y="497.2" width="6.5" height="40.8" fill="#1C1917" />
+<rect x="603.0" y="503.8" width="6.5" height="34.2" fill="#1C1917" />
+<rect x="622.3" y="491.1" width="6.5" height="46.9" fill="#1C1917" />
+<rect x="641.5" y="478.2" width="6.5" height="59.8" fill="#1C1917" />
+<rect x="660.8" y="447.0" width="6.5" height="91.0" fill="#1C1917" />
+<rect x="680.0" y="440.1" width="6.5" height="97.9" fill="#1C1917" />
+<rect x="698.5" y="432.1" width="8.1" height="105.9" fill="#141210" />
+<rect x="717.7" y="437.6" width="8.1" height="100.4" fill="#141210" />
+<rect x="737.8" y="493.7" width="6.5" height="44.3" fill="#1C1917" />
+<rect x="757.0" y="467.5" width="6.5" height="70.5" fill="#1C1917" />
+<rect x="776.3" y="471.7" width="6.5" height="66.3" fill="#1C1917" />
+<rect x="795.5" y="484.5" width="6.5" height="53.5" fill="#1C1917" />
+<rect x="814.8" y="469.3" width="6.5" height="68.7" fill="#1C1917" />
+<rect x="834.0" y="480.0" width="6.5" height="58.0" fill="#1C1917" />
+<polyline points="28.7,511.8 48.0,511.0 67.2,510.4 86.5,510.4 105.7,511.0 125.0,511.0 144.2,509.3 163.5,507.5 182.7,506.7 202.0,506.0 221.2,505.2 240.5,506.0 259.7,505.1 279.0,505.2 298.2,503.5 317.5,502.3 336.7,502.7 356.0,504.2 375.2,503.8 394.5,502.9 413.7,503.0 433.0,501.6 452.3,500.8 471.5,498.3 490.8,498.9 510.0,498.5 529.3,498.6 548.5,497.8 567.8,498.0 587.0,498.3 606.3,498.7 625.5,498.4 644.8,497.5 664.0,493.2 683.3,486.8 702.5,480.1 721.8,473.6 741.0,472.7 760.3,468.8 779.5,466.3 798.8,464.3 818.0,462.2 837.3,462.3" fill="none" stroke="#5E574E" stroke-width="1.3" stroke-dasharray="4,2" />
+<line x1="581.4" y1="418.8" x2="696.6" y2="431.5" stroke="#E03E1A" stroke-width="1.9" marker-end="url(#arrow-ch08_climax_top_railroad_tracks)" />
+<text x="574.4" y="415.1" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" font-style="italic" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round">Record Blow-Off Volume</text><text x="574.4" y="415.1" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" font-style="italic" fill="#E03E1A">Record Blow-Off Volume</text>
+</g>
+<rect x="18.0" y="428.0" width="830.0" height="110.0" fill="none" stroke="#B9B0A2" stroke-width="1.1" />
+<text x="855.0" y="513.5" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#141210">1</text>
+<text x="855.0" y="486.0" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#141210">2</text>
+<text x="855.0" y="458.5" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#141210">3</text>
+<text x="904.0" y="483.0" text-anchor="middle" transform="rotate(-90 904.0 483.0)" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#5E574E">Millions</text>
+<text x="28.7" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Jan</text>
+<text x="105.7" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Feb</text>
+<text x="182.7" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Mar</text>
+<text x="279.0" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Apr</text>
+<text x="356.0" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">May</text>
+<text x="452.3" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Jun</text>
+<text x="529.3" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Jul</text>
+<text x="606.3" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Aug</text>
+<text x="702.5" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Sep</text>
+<text x="779.5" y="552.0" text-anchor="middle" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141210">Oct</text>
+</svg>

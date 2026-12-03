@@ -1,0 +1,184 @@
+id: ch05_rs_leader_vs_index
+title: "Relative Strength Divergence — Leader vs. Market Index"
+stat_badge: "Higher Lows vs. Lower Lows"
+caption: "Synchronized dual-stack comparison: true market leader carves three higher lows above its 50-day SMA while the broad index prints three lower lows."
+layout: dual_stack
+width: 920
+
+panels:
+  - symbol: LEAD
+    timeframe: Daily
+    as_of: "11/12/24"
+    bar_style: hlc
+    scale: log
+    y_axis_label: "Price adjusted for splits"
+    y_min: 0.75
+    y_max: 2.50
+    price_height: 230
+    data:
+      source: synthetic
+      seed: 202
+      start_date: "2024-01-15"
+      freq: daily
+      warmup_bars: 55
+      start_price: 1.05
+      segments:
+        - type: trend
+          bars: 88
+          target_price: 1.92
+          volatility: 0.022
+          wave_amp: 0.024
+          vol_base: 18000000
+          vol_end: 24000000
+        - type: contraction
+          bars: 15
+          high_price: 1.98
+          low_price: 1.68
+          end_price: 2.02
+          trough_at: 0.50
+          vol_start: 35000000
+          vol_end: 24000000
+        - type: contraction
+          bars: 17
+          high_price: 2.04
+          low_price: 1.74
+          end_price: 2.06
+          trough_at: 0.48
+          vol_start: 28000000
+          vol_end: 21000000
+        - type: contraction
+          bars: 22
+          high_price: 2.08
+          low_price: 1.78
+          end_price: 2.02
+          trough_at: 0.65
+          vol_start: 26000000
+          vol_end: 16000000
+        - type: trend
+          bars: 14
+          target_price: 2.08
+          volatility: 0.015
+          wave_amp: 0.010
+          vol_base: 18000000
+          vol_end: 24000000
+        - type: bar
+          open: 2.09
+          high: 2.21
+          low: 2.08
+          close: 2.19
+          volume: 42000000
+    overlays:
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: secondary
+        width: 1.5
+    annotations:
+      - type: ellipse
+        bar: 95
+        price: 1.72
+        rx_bars: 4.5
+        ry_pct: 0.075
+      - type: ellipse
+        bar: 111
+        price: 1.77
+        rx_bars: 4.5
+        ry_pct: 0.075
+      - type: ellipse
+        bar: 134
+        price: 1.81
+        rx_bars: 4.5
+        ry_pct: 0.075
+      - type: callout
+        bar: 156
+        price: 2.18
+        dx_bars: -13.0
+        dy_px: -18
+        text: "I'm Buying Here"
+    volume:
+      enabled: true
+      height: 84
+      unit: millions
+
+  - symbol: INDEX
+    timeframe: Daily
+    as_of: "11/12/24"
+    bar_style: hlc
+    scale: linear
+    y_min: 315
+    y_max: 485
+    price_height: 230
+    data:
+      source: synthetic
+      seed: 203
+      start_date: "2024-01-15"
+      freq: daily
+      warmup_bars: 55
+      start_price: 455.0
+      segments:
+        - type: range_box
+          bars: 86
+          low_price: 420.0
+          high_price: 470.0
+          end_price: 458.0
+          volatility: 0.012
+          vol_base: 150000000
+        - type: trend
+          bars: 10
+          target_price: 400.0
+          volatility: 0.014
+          wave_amp: 0.012
+          vol_base: 175000000
+          vol_end: 195000000
+        - type: trend
+          bars: 16
+          target_price: 362.0
+          volatility: 0.015
+          wave_amp: 0.014
+          vol_base: 165000000
+          vol_end: 185000000
+        - type: trend
+          bars: 23
+          target_price: 325.0
+          volatility: 0.014
+          wave_amp: 0.012
+          vol_base: 160000000
+          vol_end: 170000000
+        - type: trend
+          bars: 22
+          target_price: 352.0
+          volatility: 0.012
+          wave_amp: 0.010
+          vol_base: 145000000
+          vol_end: 160000000
+    overlays:
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: secondary
+        width: 1.5
+    annotations:
+      - type: pane_label
+        x_frac: 0.27
+        y_frac: 0.64
+        size: 13.5
+        text: "Broad Market Index\nMarket Bottom Divergence"
+      - type: ellipse
+        bar: 95
+        price: 402.0
+        rx_bars: 4.5
+        ry_pct: 0.045
+      - type: ellipse
+        bar: 111
+        price: 364.0
+        rx_bars: 4.5
+        ry_pct: 0.045
+      - type: ellipse
+        bar: 134
+        price: 327.0
+        rx_bars: 4.5
+        ry_pct: 0.045
+    volume:
+      enabled: true
+      height: 84
+      unit: millions

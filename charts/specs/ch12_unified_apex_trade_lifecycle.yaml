@@ -1,0 +1,152 @@
+id: ch12_unified_apex_trade_lifecycle
+title: "APEX (APEX) — Sunday-to-Friday Playbook"
+stat_badge: "$50.30 Fill · $48 Stop (LVN) · Half @ $54.90 (+2R)"
+caption: "All 5 playbook stages on one chart: Phase D VCP coil above earnings AVWAP ($46.80) and $48.10 LVN, Monday buy-stop fill ($50.30), Wednesday Sell-Half at $54.90 HVN, and runner trailing 21-EMA."
+layout: single
+width: 920
+
+panels:
+  - symbol: APEX
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 44.5
+    y_max: 59.0
+    price_height: 345
+    data:
+      source: synthetic
+      seed: 1201
+      start_date: "2024-03-18"
+      freq: daily
+      warmup_bars: 35
+      start_price: 46.8
+      segments:
+        - type: bar
+          open: 46.6
+          high: 48.8
+          low: 46.4
+          close: 48.5
+          volume: 2250000
+        - type: contraction
+          bars: 12
+          high_price: 51.2
+          low_price: 47.4
+          end_price: 49.9
+          trough_at: 0.45
+          vol_start: 1200000
+          vol_end: 780000
+        - type: contraction
+          bars: 12
+          high_price: 50.1
+          low_price: 48.1
+          end_price: 49.85
+          trough_at: 0.50
+          vol_start: 680000
+          vol_end: 410000
+        - type: bar
+          open: 50.05
+          high: 51.9
+          low: 50.0
+          close: 51.7
+          volume: 2350000
+        - type: trend
+          bars: 2
+          target_price: 54.9
+          volatility: 0.012
+          vol_base: 1850000
+        - type: pullback_rally
+          bars: 8
+          low_price: 51.9
+          end_price: 56.8
+          turn_at: 0.45
+          vol_pullback: 720000
+          vol_rally: 1650000
+    overlays:
+      - type: volume_profile
+        start_bar: 0
+        end_bar: 24
+        bins: 20
+        dock: left
+        max_width_pct: 0.18
+        show_levels: false
+      - type: ema
+        period: 21
+        label: "EMA(21)"
+        tone: secondary
+        width: 1.4
+      - type: avwap
+        anchor: 0
+        label: "Earnings AVWAP ($46.80)"
+        tone: tertiary
+        style: dashed
+        width: 1.5
+      - type: avwap
+        anchor: 25
+        label: "Breakout AVWAP"
+        tone: primary
+        style: dotted
+        width: 1.6
+    bar_highlights:
+      - bar: 25
+        style: bold
+      - bar: 27
+        style: bold
+    annotations:
+      - type: hline
+        price: 50.20
+        start_bar: 12
+        end_bar: 35
+        style: dashed
+        label: "Pivot $50.20 (Mon Fill $50.30 · Breakeven Trail)"
+        label_pos: left
+        label_dy: -6
+      - type: hline
+        price: 48.00
+        start_bar: 16
+        end_bar: 27
+        style: dotted
+        tone: secondary
+        label: "Hard Stop $48.00 (Behind $48.10 LVN)"
+        label_pos: left
+        label_dy: 12
+      - type: hline
+        price: 55.25
+        start_bar: 23
+        end_bar: 34
+        style: dotted
+        tone: secondary
+        label: "Overhead HVN $55.25"
+        label_pos: right
+        label_dy: 12
+      - type: callout
+        bar: 25
+        price: 51.8
+        dx_bars: -5.5
+        dy_px: -28
+        text: "Mon 10:15am: 90 sh @ $50.30"
+      - type: callout
+        bar: 27
+        price: 54.9
+        dx_bars: -4.5
+        dy_px: -26
+        anchor: end
+        text: "Wed: Sell Half 45 sh @ $54.90 (+2.0R)"
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 25
+          style: bold
+        - bar: 27
+          style: bold
+      annotations:
+        - type: trend_arrow
+          start_bar: 13
+          start_price: 1050000
+          end_bar: 24
+          end_price: 450000
+          label: "VDU Coil"
+          label_dy: -12

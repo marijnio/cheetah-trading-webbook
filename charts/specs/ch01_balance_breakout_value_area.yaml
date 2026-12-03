@@ -1,0 +1,109 @@
+id: ch01_balance_breakout_value_area
+title: "ACME Corp. (ACME) — Balance Breakout & Value Area Edge"
+stat_badge: "VAL $48 · VPOC $50 · VAH $52"
+caption: "Four-week balance box mapped by docked Volume Profile: genuine breakout gaps above $52.00 VAH, retests the upper value edge on calm volume, and continues."
+layout: single
+width: 920
+
+panels:
+  - symbol: ACME
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 46.5
+    y_max: 56.8
+    price_height: 330
+    data:
+      source: synthetic
+      seed: 1101
+      start_date: "2024-03-01"
+      freq: daily
+      warmup_bars: 30
+      start_price: 50.0
+      segments:
+        - type: range_box
+          bars: 22
+          low_price: 48.0
+          high_price: 52.0
+          end_price: 51.3
+          volatility: 0.013
+          cycles: 2.8
+          vol_base: 950000
+          vol_end: 820000
+        - type: bar
+          open: 52.3
+          high: 53.1
+          low: 52.1
+          close: 52.6
+          volume: 1950000
+        - type: pullback_rally
+          bars: 10
+          low_price: 51.95
+          end_price: 55.4
+          turn_at: 0.35
+          vol_pullback: 620000
+          vol_rally: 1750000
+    overlays:
+      - type: volume_profile
+        start_bar: 0
+        end_bar: 21
+        bins: 20
+        dock: left
+        max_width_pct: 0.22
+        show_levels: true
+    bar_highlights:
+      - bar: 22
+        style: bold
+    annotations:
+      - type: zone
+        low_price: 48.0
+        high_price: 52.0
+        start_bar: 0
+        end_bar: 21
+      - type: hline
+        price: 52.00
+        start_bar: 0
+        end_bar: 32
+        style: dashed
+        label: "VAH $52.00 (Balance Edge)"
+        label_pos: left
+        label_dy: -6
+      - type: hline
+        price: 50.00
+        start_bar: 0
+        end_bar: 26
+        style: dotted
+        tone: secondary
+        label: "VPOC $50.00 (Fair Value)"
+        label_pos: left
+        label_dy: -5
+      - type: hline
+        price: 48.00
+        start_bar: 0
+        end_bar: 26
+        style: dashed
+        label: "VAL $48.00"
+        label_pos: left
+        label_dy: 12
+      - type: callout
+        bar: 22
+        price: 53.1
+        dx_bars: -5.5
+        dy_px: -26
+        text: "Earnings Gap Breakout"
+      - type: callout
+        bar: 25
+        price: 52.0
+        dx_bars: -4.5
+        dy_px: 44
+        anchor: end
+        text: "VAH Retest Holds ($52.00)\nStop Behind $51.60 LVN"
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 22
+          style: bold

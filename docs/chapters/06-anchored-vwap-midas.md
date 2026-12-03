@@ -111,6 +111,11 @@ Like water backing up behind a narrowing dam, an **AVWAP Pinch** forms when pric
 
     As APEX coils between the rising green AVWAP (**\$51.50**) and falling red AVWAP (**\$53.00**), **you do not buy inside the Pinch**—Pinches can break down if catalysts sour. Instead, set an alert at **\$53.00**. When APEX clears the red AVWAP on $1.6\times$ volume, holds a higher-low at **\$51.50**, and triggers an **Option B** higher-high at **\$53.50**, you buy **500 shares at \$53.50** with a **\$2.00** stop at **\$51.50** (**\$1,000** = $1R$). Shannon's **AVWAP Cross Purchase** gets you in **\$6.50 cheaper** than waiting for a traditional **\$60.00** breakout, with a far tighter stop.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Anchored VWAP Pinch and Option B Breakout](../assets/charts/ch06_avwap_pinch.svg){ loading=lazy }
+  <figcaption><strong>Figure 6.1 — The AVWAP Pinch:</strong> Support AVWAP anchored to the \$40.00 base low and resistance AVWAP anchored to the \$60.00 swing high compress price before Option B clears \$53.50 on 1.6x volume. Click to expand.</figcaption>
+</figure>
+
 #### AVWAP Handoffs, MIDAS Hierarchies & The Foothill Pattern
 
 Trends surge, pause, and accelerate like a relay team passing the baton. Anchor a new curve at each acceleration bounce off the prior curve—Shannon's **AVWAP Handoff (Layering)** and Hawkins' **MIDAS Hierarchy ($S_1 \dots S_n$)**. Often an explosive run begins from Levine's **Foothill Pattern**: quiet, tight bounces along an initial support curve ($S_{\text{foothill}}$) beneath a descending $R_{\text{foothill}}$ before breaking out. Most trends print **3 to 4 Handoff layers** before snapping.
@@ -121,6 +126,11 @@ Trends surge, pause, and accelerate like a relay team passing the baton. Anchor 
     1. **Handoff $S_2$:** VOLT rallies to **\$42.00**, bounces sharply off $S_1$ at **\$38.00**, and hits new highs. Anchor **$S_2$ at \$38.00** and raise your stop to **\$37.50**.
     2. **Handoff $S_3$:** VOLT surges to **\$55.00**, bounces off $S_2$ at **\$50.00**, and reaches **\$64.00**. Anchor **$S_3$ at \$50.00** and trail remaining shares beneath $S_3$ (or stagger exits across $S_3$ and $S_2$).
     3. **Clean Exit:** When VOLT closes below $S_3$ at **\$56.50**, you lock in **+\$26.00/share** (**+\$10.4R**) instead of giving back gains to $S_1$ near **\$41.00** ([Chapter 10](10-position-sizing-pyramiding-management.md#framework-synthesis)).
+
+<figure class="ctp-chart" markdown>
+  ![VOLT MIDAS Foothill Pattern and AVWAP Handoffs](../assets/charts/ch06_avwap_handoffs_foothill.svg){ loading=lazy }
+  <figcaption><strong>Figure 6.2 — MIDAS Foothill &amp; AVWAP Handoffs ($S_1 \to S_3$):</strong> Anchoring new VWAP layers at each structural bounce (\$28.00 → \$38.00 → \$50.00) tightens trailing protection so closing below $S_3$ at \$56.50 locks +10.4R. Click to expand.</figcaption>
+</figure>
 
 #### Parabolic Warning: MIDAS Topfinder (`TB-F`) Exhaustion
 

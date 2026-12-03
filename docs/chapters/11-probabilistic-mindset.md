@@ -54,6 +54,11 @@ True **risk acceptance** means pricing the cost to test an edge and feeling zero
 
     **Daily/Weekly Chart Rule:** Treat the full **$1R$ loss** (\$150) as spent insurance *before* entry. Place a hard structural stop, and never front-run it on normal intra-pattern noise.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Normal Pullback Noise vs Hard Structural Stop](../assets/charts/ch11_bob_cta_vs_hard_stop.svg){ loading=lazy }
+  <figcaption><strong>Figure 11.1 — Accepting Risk vs. the 'Bob CTA' Trap:</strong> A normal intra-pattern dip to \$48.50 (-0.5R) never touches the \$47.00 hard structural stop (-1R) before APEX launches to \$62.00 (+4R). Click to expand.</figcaption>
+</figure>
+
 ---
 
 ### 2. Sample-Size Thinking, The 20-Trade Block & Managing Variance

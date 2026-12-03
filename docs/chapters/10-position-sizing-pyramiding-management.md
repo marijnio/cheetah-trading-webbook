@@ -93,6 +93,11 @@ Like a boxer following a landed jab with a right cross (O'Neil), build positions
        - *Lot 2 (40 sh @ \$52.50):* Stop at \$50.00 = **\$100 risk**.
        - *Result:* You **doubled share size** with net risk **flat at \$100 (`0.5%`)**. Adding at **\$55.00** with a **\$52.50** stop turns the entire 80-share stake into a **zero-risk Free Roll**.
 
+<figure class="ctp-chart" markdown>
+  ![VOLT Risk-Neutral Pyramiding Add and Reduce](../assets/charts/ch10_pyramiding_free_roll.svg){ loading=lazy }
+  <figcaption><strong>Figure 10.1 — Risk-Neutral Pyramiding ('Add and Reduce'):</strong> Adding 40 shares at \$52.50 while raising the stop to \$50.00 keeps net risk flat at \$100; adding at \$55.00 with a \$52.50 stop locks a zero-risk Free Roll trailed on the 21-day EMA. Click to expand.</figcaption>
+</figure>
+
 **Resolving the Scaling-Out Debate:** Minervini's **Sell-Half / Free Roll** (`+20%` or `+2R–3R`) and Shannon's **Trim and Trail** (`1/3`–`1/2` into surges/AVWAP targets) eliminate regret. Tharp warns habitual scaling out creates **Reverse Position Sizing**—suffering 100%-sized losses while riding big winners with 33% stubs.
 
 *Desk Resolution:* **Restrict partial trims (`1/3`–`1/2`) strictly to Base 3+ / climax extensions or `≥2.5R–3R` overhead AVWAP/HVN resistance.** On **Base 1–2 leaders** and **8-Week Holds**, **hold 100% size** and trail structure.

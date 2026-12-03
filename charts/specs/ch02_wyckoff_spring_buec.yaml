@@ -1,0 +1,157 @@
+id: ch02_wyckoff_spring_buec
+title: "KOVA Medical (KOVA) — Wyckoff Phases A–E (Spring & BUEC)"
+stat_badge: "$38 Support · $46 Creek · $36.20 Spring"
+caption: "Genuine Wyckoff accumulation: Phase A stops the drop, Phase B absorbs supply, Phase C sweeps stops ($36.20 Spring + tight ST), and Phase D clears the Creek ($46.00) with a calm BUEC."
+layout: single
+width: 920
+
+panels:
+  - symbol: KOVA
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 33.2
+    y_max: 53.5
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 2202
+      start_date: "2024-02-01"
+      freq: daily
+      warmup_bars: 30
+      start_price: 46.5
+      segments:
+        - type: trend
+          bars: 8
+          target_price: 38.6
+          volatility: 0.018
+          vol_base: 1050000
+          vol_end: 1550000
+        - type: bar
+          open: 38.8
+          high: 39.2
+          low: 37.6
+          close: 38.3
+          volume: 2350000
+        - type: trend
+          bars: 8
+          target_price: 45.8
+          volatility: 0.019
+          vol_base: 1350000
+          vol_end: 1050000
+        - type: pullback_rally
+          bars: 10
+          low_price: 38.2
+          end_price: 43.2
+          turn_at: 0.55
+          vol_pullback: 760000
+          vol_rally: 880000
+        - type: range_box
+          bars: 26
+          low_price: 38.2
+          high_price: 45.7
+          end_price: 39.1
+          volatility: 0.017
+          cycles: 2.2
+          vol_base: 820000
+          vol_end: 620000
+        - type: bar
+          open: 38.9
+          high: 39.1
+          low: 36.2
+          close: 38.4
+          volume: 1750000
+        - type: bar
+          open: 38.35
+          high: 38.65
+          low: 38.10
+          close: 38.30
+          volume: 420000
+        - type: trend
+          bars: 5
+          target_price: 45.6
+          volatility: 0.015
+          vol_base: 950000
+          vol_end: 1200000
+        - type: bar
+          open: 45.7
+          high: 47.8
+          low: 45.5
+          close: 47.5
+          volume: 2300000
+        - type: pullback_rally
+          bars: 12
+          low_price: 46.1
+          end_price: 51.8
+          turn_at: 0.38
+          vol_pullback: 540000
+          vol_rally: 1550000
+    bar_highlights:
+      - bar: 54
+        style: bold
+      - bar: 61
+        style: bold
+    annotations:
+      - type: hline
+        price: 46.00
+        start_bar: 16
+        end_bar: 73
+        style: dashed
+        label: "Creek $46.00"
+        label_pos: left
+        label_dy: -6
+      - type: hline
+        price: 38.00
+        start_bar: 8
+        end_bar: 62
+        style: dashed
+        label: "Support $38.00"
+        label_pos: left
+        label_dy: -5
+      - type: event_tag
+        bar: 8
+        pos: below
+        label: "SC"
+      - type: event_tag
+        bar: 16
+        pos: above
+        label: "AR"
+      - type: event_tag
+        bar: 22
+        pos: below
+        label: "ST"
+      - type: callout
+        bar: 54
+        price: 36.2
+        dx_bars: -6.0
+        dy_px: 15
+        text: "Phase C Spring $36.20\n(4.7% Shakeout)"
+      - type: event_tag
+        bar: 55
+        pos: above
+        label: "ID/NR4 ST"
+      - type: callout
+        bar: 61
+        price: 47.5
+        dx_bars: -6.5
+        dy_px: -28
+        text: "SOSbar / JAC (2.3x Vol)"
+      - type: event_tag
+        bar: 65
+        price: 46.1
+        pos: below
+        dy: 4
+        label: "BUEC $46.10"
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 54
+          style: bold
+        - bar: 55
+          style: hollow
+        - bar: 61
+          style: bold

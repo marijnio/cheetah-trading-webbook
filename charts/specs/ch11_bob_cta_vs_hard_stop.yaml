@@ -1,0 +1,111 @@
+id: ch11_bob_cta_vs_hard_stop
+title: "APEX (APEX) — Pullback Noise vs. Hard Stop"
+stat_badge: "$50 Entry · $47 Stop (-1R) → +4R ($62)"
+caption: "Treating $150 as spent insurance upfront prevents front-running normal noise: dipping to $48.50 (-0.5R) leaves the $47.00 structural stop intact before APEX rallies to $62.00 (+4R)."
+layout: single
+width: 920
+
+panels:
+  - symbol: APEX
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 44.5
+    y_max: 64.5
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 1101
+      start_date: "2024-04-01"
+      freq: daily
+      warmup_bars: 30
+      start_price: 49.0
+      segments:
+        - type: contraction
+          bars: 10
+          high_price: 50.0
+          low_price: 47.4
+          end_price: 49.8
+          trough_at: 0.45
+          vol_start: 1000000
+          vol_end: 480000
+        - type: bar
+          open: 50.0
+          high: 51.3
+          low: 49.9
+          close: 51.0
+          volume: 1850000
+        - type: pullback_rally
+          bars: 6
+          low_price: 48.5
+          end_price: 50.2
+          turn_at: 0.60
+          vol_pullback: 580000
+          vol_rally: 1050000
+        - type: trend
+          bars: 16
+          target_price: 62.2
+          volatility: 0.013
+          wave_amp: 0.008
+          vol_base: 1350000
+          vol_end: 1650000
+    overlays:
+      - type: ema
+        period: 21
+        label: "EMA(21)"
+        tone: secondary
+        width: 1.5
+    bar_highlights:
+      - bar: 10
+        style: bold
+    annotations:
+      - type: zone
+        low_price: 47.0
+        high_price: 50.0
+        start_bar: 9
+        end_bar: 20
+        label: "Pre-Accepted 1R Risk ($150)"
+        align: right
+      - type: hline
+        price: 50.00
+        start_bar: 0
+        end_bar: 22
+        style: dashed
+        label: "Pivot Entry $50.00"
+        label_pos: left
+        label_dy: -6
+      - type: hline
+        price: 47.00
+        start_bar: 2
+        end_bar: 24
+        style: dashed
+        label: "Hard Structural Stop $47.00 (-1R)"
+        label_pos: left
+        label_dy: 12
+      - type: ellipse
+        bar: 14
+        price: 48.9
+        rx_bars: 2.2
+        ry_pct: 0.03
+      - type: callout
+        bar: 14
+        price: 48.5
+        dx_bars: 3.5
+        dy_px: 26
+        anchor: start
+        text: "Normal Dip $48.50 (-0.5R)\n('Bob CTA' Bails at $50 BE)"
+      - type: callout
+        bar: 32
+        price: 62.2
+        dx_bars: -7.5
+        dy_px: -10
+        text: "Target +4R ($62.00 = +$600)"
+    volume:
+      enabled: true
+      height: 100
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 10
+          style: bold

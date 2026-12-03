@@ -1,0 +1,140 @@
+id: ch10_pyramiding_free_roll
+title: "VOLT (VOLT) — Risk-Neutral Pyramiding"
+stat_badge: "40 sh @ $50 → +40 sh @ $52.50 → Free Roll @ $55"
+caption: "Doubling position size without increasing net risk ($100 flat): Add #1 raises stop to $50.00; Add #2 at $55.00 raises stop to $52.50, creating a zero-risk Free Roll trailed on the 21-EMA."
+layout: single
+width: 920
+
+panels:
+  - symbol: VOLT
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 45.5
+    y_max: 68.5
+    price_height: 340
+    data:
+      source: synthetic
+      seed: 1001
+      start_date: "2024-04-01"
+      freq: daily
+      warmup_bars: 30
+      start_price: 49.2
+      segments:
+        - type: contraction
+          bars: 12
+          high_price: 50.0
+          low_price: 47.6
+          end_price: 49.8
+          trough_at: 0.45
+          vol_start: 1050000
+          vol_end: 490000
+        - type: bar
+          open: 50.0
+          high: 51.4
+          low: 49.8
+          close: 51.2
+          volume: 1850000
+        - type: pullback_rally
+          bars: 6
+          low_price: 50.5
+          end_price: 52.4
+          turn_at: 0.45
+          vol_pullback: 680000
+          vol_rally: 1150000
+        - type: bar
+          open: 52.5
+          high: 53.9
+          low: 52.3
+          close: 53.6
+          volume: 1920000
+        - type: pullback_rally
+          bars: 6
+          low_price: 52.8
+          end_price: 54.8
+          turn_at: 0.45
+          vol_pullback: 720000
+          vol_rally: 1220000
+        - type: bar
+          open: 55.0
+          high: 56.8
+          low: 54.8
+          close: 56.5
+          volume: 2100000
+        - type: trend
+          bars: 14
+          target_price: 66.5
+          volatility: 0.012
+          wave_amp: 0.008
+          vol_base: 1400000
+          vol_end: 1650000
+    overlays:
+      - type: ema
+        period: 21
+        label: "EMA(21)"
+        tone: secondary
+        width: 1.5
+    bar_highlights:
+      - bar: 12
+        style: bold
+      - bar: 19
+        style: bold
+      - bar: 26
+        style: bold
+    annotations:
+      - type: hline
+        price: 47.50
+        start_bar: 8
+        end_bar: 19
+        style: dotted
+        tone: secondary
+        label: "Initial Stop $47.50"
+        label_pos: left
+        label_dy: 12
+      - type: hline
+        price: 50.00
+        start_bar: 12
+        end_bar: 26
+        style: dashed
+        label: "Stop Raised → $50.00 (Net Risk = $100)"
+        label_pos: right
+        label_dy: 12
+      - type: hline
+        price: 52.50
+        start_bar: 19
+        end_bar: 36
+        style: dashed
+        label: "Stop Raised → $52.50 (Free Roll!)"
+        label_pos: right
+        label_dy: 12
+      - type: callout
+        bar: 12
+        price: 51.4
+        dx_bars: -4.5
+        dy_px: -34
+        text: "1. Pilot Buy $50.00\n(40 sh · $100 Risk)"
+      - type: callout
+        bar: 19
+        price: 53.9
+        dx_bars: -4.5
+        dy_px: -34
+        text: "2. Add #1 @ $52.50\n(+40 sh = 80 sh)"
+      - type: callout
+        bar: 26
+        price: 56.8
+        dx_bars: -4.5
+        dy_px: -34
+        text: "3. Add #2 @ $55.00\n(Zero-Risk Free Roll)"
+    volume:
+      enabled: true
+      height: 100
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 12
+          style: bold
+        - bar: 19
+          style: bold
+        - bar: 26
+          style: bold

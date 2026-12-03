@@ -1,0 +1,162 @@
+id: ch07_vcp_pivot_entry
+title: "APEX Corp. (APEX) — Stage 2 VCP Setup"
+stat_badge: "30W 28/4 3T · Buy Stop $50.20"
+caption: "Weekly HLC plot showing Stage 2 advance, progressive VCP contractions (-28% → -14% → -4%), right-side volume dry-up, and breakout buy-stop."
+layout: single
+width: 920
+
+panels:
+  - symbol: APEX
+    timeframe: Weekly
+    as_of: "3/14/25"
+    bar_style: hlc
+    scale: log
+    y_axis_label: "Price (log)"
+    y_min: 17.5
+    y_max: 64.0
+    price_height: 340
+    data:
+      source: synthetic
+      seed: 101
+      start_date: "2024-01-26"
+      freq: weekly
+      warmup_bars: 45
+      start_price: 21.0
+      segments:
+        - type: range_box
+          bars: 14
+          low_price: 19.5
+          high_price: 23.0
+          end_price: 22.8
+          volatility: 0.025
+          vol_base: 420000
+        - type: trend
+          bars: 18
+          target_price: 52.0
+          volatility: 0.028
+          wave_amp: 0.022
+          vol_base: 850000
+          vol_end: 1420000
+        - type: contraction
+          bars: 12
+          high_price: 52.0
+          low_price: 37.44
+          end_price: 50.8
+          trough_at: 0.45
+          vol_start: 1350000
+          vol_end: 820000
+        - type: contraction
+          bars: 9
+          high_price: 51.0
+          low_price: 43.85
+          end_price: 50.1
+          trough_at: 0.45
+          vol_start: 840000
+          vol_end: 490000
+        - type: contraction
+          bars: 5
+          high_price: 50.1
+          low_price: 48.05
+          end_price: 49.95
+          trough_at: 0.50
+          vol_start: 420000
+          vol_end: 250000
+        - type: bar
+          open: 50.15
+          high: 55.10
+          low: 50.00
+          close: 54.60
+          volume: 2380000
+    overlays:
+      - type: sma
+        period: 10
+        label: "SMA(10)"
+        tone: secondary
+        style: solid
+        width: 1.3
+      - type: sma
+        period: 40
+        label: "SMA(40)"
+        tone: primary
+        style: solid
+        width: 1.6
+    bar_highlights:
+      - bar: 58
+        style: bold
+    annotations:
+      - type: trend_arrow
+        start_bar: 15
+        start_price: 27.6
+        end_bar: 30
+        end_price: 51.8
+        label: "Stage 2"
+        label_dy: -16
+      - type: vcp_arc
+        start_bar: 32
+        start_price: 49.6
+        trough_price: 35.8
+        end_bar: 43
+        end_price: 49.6
+        label: "-28%"
+      - type: vcp_arc
+        start_bar: 44
+        start_price: 49.2
+        trough_price: 42.3
+        end_bar: 52
+        end_price: 49.2
+        label: "-14%"
+      - type: vcp_arc
+        start_bar: 53
+        start_price: 48.8
+        trough_price: 46.8
+        end_bar: 57
+        end_price: 48.8
+        label: "-4%"
+      - type: hline
+        price: 50.20
+        start_bar: 44
+        end_bar: 58
+        style: dashed
+        tone: secondary
+        label: "Pivot $50.20"
+        label_pos: left
+        label_dy: -5
+      - type: hline
+        price: 48.00
+        start_bar: 52
+        end_bar: 58
+        style: dotted
+        tone: secondary
+      - type: callout
+        bar: 56
+        price: 48.00
+        dx_bars: -2.5
+        dy_px: 58
+        size: 11.0
+        tone: secondary
+        italic: false
+        anchor: middle
+        text: "Stop $48.00 (-4.4%)"
+      - type: callout
+        bar: 58
+        price: 53.2
+        dx_bars: -6.5
+        dy_px: -22
+        text: "I'm Buying Here"
+    volume:
+      enabled: true
+      height: 112
+      unit: millions
+      adv_period: 10
+      bar_highlights:
+        - bar: 58
+          style: bold
+      annotations:
+        - type: trend_arrow
+          start_bar: 44
+          start_price: 1150000
+          end_bar: 57
+          end_price: 380000
+          label: "Volume Dry-Up"
+          label_dy: -12
+          tone: primary

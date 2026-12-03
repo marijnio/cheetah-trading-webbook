@@ -105,6 +105,11 @@ If anxiety still freezes execution, Mark Douglas (*Trading in the Zone*) allows 
     - **Monday–Wednesday (Execution & Trail):** At 10:15 a.m. Monday, APEX breaks \$50.20 on 2.4x pace and fills **90 shares at \$50.30**; your **\$48.00 hard stop** (\$207 total risk $\approx 1R$) goes live immediately. By Wednesday afternoon, APEX hits **\$54.90** (+2.0R) near an overhead HVN at \$55.25. Using Minervini's **Sell-Half Rule**, you sell **45 shares at \$54.90** (+\$207 realized) and raise the stop on the remaining 45 shares to breakeven (\$50.30), trailing beneath the rising 21-day EMA / breakout AVWAP (**\$51.80**) per [Chapter 10](10-position-sizing-pyramiding-management.md#framework-synthesis).
     - **Friday Post-Market (15 min):** Save the marked-up chart, log the partial exit and runner in your ledger, and score **Rule Compliance: A**—zero midday tinkering.
 
+<figure class="ctp-chart" markdown>
+  ![APEX Sunday-to-Friday Unified Playbook Execution](../assets/charts/ch12_unified_apex_trade_lifecycle.svg){ loading=lazy }
+  <figcaption><strong>Figure 12.1 — Unified Playbook Lifecycle (Sunday to Friday):</strong> Tight VCP coil above earnings AVWAP (\$46.80) and the \$48.10 LVN triggers Monday's buy-stop (\$50.30 fill) with a \$48.00 stop, followed by Wednesday's Sell-Half at \$54.90 (+2.0R) and a breakeven-protected runner along the 21-day EMA / breakout AVWAP. Click to expand.</figcaption>
+</figure>
+
 ---
 
 ### 4. Stage 4 of the Loop: Post-Trade Statistical Dashboard & Periodic Audits

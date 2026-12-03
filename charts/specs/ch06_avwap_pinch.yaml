@@ -1,0 +1,136 @@
+id: ch06_avwap_pinch
+title: "APEX (APEX) — The AVWAP Pinch"
+stat_badge: "Support AVWAP ($51.50) + Resistance AVWAP ($53)"
+caption: "Rising support AVWAP from the $40 base low and falling resistance AVWAP from $60 pinch APEX before Option B clears $53.50 ($6.50 earlier than the $60 breakout)."
+layout: single
+width: 920
+
+panels:
+  - symbol: APEX
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 38.0
+    y_max: 63.0
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 6601
+      start_date: "2024-03-04"
+      freq: daily
+      warmup_bars: 55
+      start_price: 40.5
+      segments:
+        - type: bar
+          open: 40.4
+          high: 41.2
+          low: 40.0
+          close: 41.0
+          volume: 1300000
+        - type: trend
+          bars: 20
+          target_price: 59.6
+          volatility: 0.018
+          wave_amp: 0.012
+          vol_base: 1050000
+          vol_end: 1450000
+        - type: bar
+          open: 59.5
+          high: 60.2
+          low: 58.9
+          close: 59.3
+          volume: 1650000
+        - type: pullback_rally
+          bars: 14
+          low_price: 50.8
+          end_price: 53.6
+          turn_at: 0.65
+          vol_pullback: 950000
+          vol_rally: 720000
+        - type: range_box
+          bars: 14
+          low_price: 51.6
+          high_price: 53.3
+          end_price: 52.8
+          volatility: 0.008
+          vol_base: 580000
+          vol_end: 450000
+        - type: bar
+          open: 52.7
+          high: 54.1
+          low: 52.6
+          close: 53.8
+          volume: 1680000
+        - type: trend
+          bars: 15
+          target_price: 61.8
+          volatility: 0.013
+          wave_amp: 0.008
+          vol_base: 1350000
+          vol_end: 1450000
+    overlays:
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: tertiary
+        style: dashed
+        width: 1.3
+      - type: avwap
+        anchor: 0
+        label: "Support AVWAP ($40 Low)"
+        tone: secondary
+        style: solid
+        width: 1.6
+      - type: avwap
+        anchor: 21
+        label: "Resistance AVWAP ($60 High)"
+        tone: primary
+        style: solid
+        width: 1.6
+    bar_highlights:
+      - bar: 50
+        style: bold
+    annotations:
+      - type: callout
+        bar: 0
+        price: 40.2
+        dx_bars: 5.5
+        dy_px: 12
+        anchor: start
+        size: 10.5
+        text: "Anchor: Base Low ($40)"
+      - type: event_tag
+        bar: 21
+        pos: above
+        label: "Swing High ($60)"
+      - type: ellipse
+        bar: 44
+        price: 52.4
+        rx_bars: 6.0
+        ry_pct: 0.045
+        label: "AVWAP Pinch (Do Not Buy Inside)"
+        label_pos: below
+      - type: callout
+        bar: 50
+        price: 54.1
+        dx_bars: -6.0
+        dy_px: -34
+        text: "Option B Entry $53.50\n(1.6x Vol Cross)"
+      - type: hline
+        price: 51.50
+        start_bar: 40
+        end_bar: 55
+        style: dotted
+        tone: secondary
+        label: "Stop $51.50"
+        label_pos: right
+        label_dy: 12
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 50
+          style: bold

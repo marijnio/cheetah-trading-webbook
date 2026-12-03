@@ -51,6 +51,11 @@ Judging market health from an evening Dow headline is like checking one dry fron
 
     Six weeks later, after a **10% pullback to 4,500**, the S&P reverses intraday to close **+0.8%** (**Day 1 rally attempt**). Days 2–3 drift sideways on lighter volume while you stay in cash. On **Day 5**, the S&P surges **+2.1%** to **4,640** on volume **+30% above Day 4** and above its 50-day average (**Follow-Through Day**). You initiate **0.25R–0.5R pilot buys** in fresh RS leaders breaking out of tight bases.
 
+<figure class="ctp-chart" markdown>
+  ![S&P 500 Distribution Days and Day-5 Follow-Through Day](../assets/charts/ch05_distribution_days_ftd.svg){ loading=lazy }
+  <figcaption><strong>Figure 5.1 — Distribution Days &amp; Day-5 Follow-Through Day:</strong> Five heavy-volume Distribution Days (`D1`–`D5`) near 5,000 warn of institutional selling; after a 10% drop to 4,500, Day 1 reverses and Day 5 prints a +2.1% FTD on surging volume. Click to expand.</figcaption>
+</figure>
+
 | Framework Lens | Primary Gauges | Role in Unified Playbook | Actionable Stock Swing Rule |
 |---|---|---|---|
 | **Weinstein Weekly** | Index vs. 30-wk SMA, NYSE A-D Line, 200-day MI, Weekly Common NH–NL, World Avg, Bellwethers | Macro regime & **risk context** | No new longs in confirmed index Stage 4. Use A-D / NH–NL divergences to tighten stops, never to fight rising leaders blindly. |
@@ -95,6 +100,11 @@ Opening a brilliant restaurant on a boarded-up dead end starves you of foot traf
 
     **Daily Chart Rule:** Buy the **#1 or #2 RS and earnings leader** in a strong subgroup—never the "cheaper" sympathy laggard.
 
+<figure class="ctp-chart" markdown>
+  ![Leader Higher Lows vs Broad Market Index Lower Lows](../assets/charts/ch05_rs_leader_vs_index.svg){ loading=lazy }
+  <figcaption><strong>Figure 5.2 — Relative Strength Divergence (Leader vs. Index):</strong> Synchronized dual-stack plot showing a true institutional leader carving three higher lows above its rising 50-day SMA while the broad market index prints three lower lows. Click to expand.</figcaption>
+</figure>
+
 ---
 
 ### 3. Relative Strength Architecture & Overhead Supply
@@ -118,6 +128,11 @@ Picture two runners hitting a muddy uphill stretch. Runner A slows from a 6-minu
     Medical-device stock **VITA** builds a 10-month Stage 1 base below a three-year-old **\$30.00** peak. It rallies 50% from **\$20.00** to **\$30.00**, then tightens for three weeks between **\$28.50 and \$30.00** on volume 40% below average. Its **RS Rating hits 88**, its daily RS line hits a 12-month high *inside* the coil, and weekly **Mansfield RS crosses from `-0.04` above `0.00`**.
 
     As `VITA` clears **\$30.20** into **virgin 10-year territory** on **2.4× weekly volume** (**Triple Confirmation Pattern**), buying **300 shares at \$30.25** with a **\$28.25** stop (**$1R$ = \$2.00**, **\$600** risk) captures a Stage 2 run toward **\$48.00+** (`+8.8R`). Meanwhile, peer **DRAG** breaks out at **\$22.00** into 1-year-old trapped supply at **\$24.50** with negative Mansfield RS (`-0.12`) and stalls immediately.
+
+<figure class="ctp-chart" markdown>
+  ![VITA Mansfield RS Zero-Line Cross and Virgin Territory Breakout](../assets/charts/ch05_mansfield_rs_virgin_territory.svg){ loading=lazy }
+  <figcaption><strong>Figure 5.3 — Mansfield Zero-Line Cross &amp; Virgin Territory:</strong> Tight coiling below \$30.00 pushes weekly Mansfield RS across the 0.00 zero line right before VITA clears three-year resistance on 2.4x volume. Click to expand.</figcaption>
+</figure>
 
 | Metric | Formula / Logic | Timeframe | Bullish Threshold | What It Is *Not* / Mistake |
 |---|---|---|---|---|

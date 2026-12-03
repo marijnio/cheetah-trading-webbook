@@ -1,0 +1,144 @@
+id: ch08_lsfb_hs_short_setup
+title: "IRON (IRON) — H&S Top & Downside Swing Rule"
+stat_badge: "Head $100 − Neck $80 = $20 → Target $60"
+caption: "Classic six-month Head & Shoulders top: light-volume Right Shoulder ($90) fails under the declining 30-week SMA, short entry breaks $80 neckline toward the $60 target."
+layout: single
+width: 920
+
+panels:
+  - symbol: IRON
+    timeframe: Weekly
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 54.0
+    y_max: 108.0
+    price_height: 335
+    data:
+      source: synthetic
+      seed: 8802
+      start_date: "2024-01-05"
+      freq: weekly
+      warmup_bars: 35
+      start_price: 82.0
+      segments:
+        - type: pullback_rally
+          bars: 7
+          low_price: 80.5
+          end_price: 94.0
+          turn_at: 0.25
+          vol_pullback: 950000
+          vol_rally: 1550000
+        - type: pullback_rally
+          bars: 7
+          low_price: 80.2
+          end_price: 100.0
+          turn_at: 0.45
+          vol_pullback: 1150000
+          vol_rally: 1950000
+        - type: trend
+          bars: 5
+          target_price: 80.4
+          volatility: 0.018
+          vol_base: 1650000
+        - type: pullback_rally
+          bars: 6
+          low_price: 90.0
+          end_price: 80.6
+          turn_at: 0.55
+          vol_pullback: 720000
+          vol_rally: 1150000
+        - type: bar
+          open: 80.4
+          high: 80.8
+          low: 76.2
+          close: 76.8
+          volume: 2350000
+        - type: trend
+          bars: 4
+          target_price: 68.0
+          volatility: 0.020
+          vol_base: 1850000
+        - type: pullback_rally
+          bars: 5
+          low_price: 74.8
+          end_price: 67.2
+          turn_at: 0.55
+          vol_pullback: 680000
+          vol_rally: 1450000
+        - type: trend
+          bars: 5
+          target_price: 60.8
+          volatility: 0.016
+          vol_base: 1550000
+    overlays:
+      - type: sma
+        period: 30
+        label: "SMA(30-wk)"
+        tone: secondary
+        width: 1.5
+    bar_highlights:
+      - bar: 25
+        style: bold
+    annotations:
+      - type: event_tag
+        bar: 6
+        price: 94.5
+        pos: above
+        label: "LS ($94)"
+      - type: event_tag
+        bar: 13
+        price: 100.5
+        pos: above
+        label: "Head ($100)"
+      - type: event_tag
+        bar: 22
+        price: 90.5
+        pos: above
+        label: "RS ($90, Light Vol)"
+      - type: hline
+        price: 80.00
+        start_bar: 2
+        end_bar: 32
+        style: dashed
+        label: "Neckline $80.00"
+        label_pos: left
+        label_dy: 12
+      - type: hline
+        price: 84.10
+        start_bar: 23
+        end_bar: 29
+        style: dotted
+        tone: secondary
+        label: "Initial Buy-Stop $84.10"
+        label_pos: right
+        label_dy: -5
+      - type: callout
+        bar: 25
+        price: 78.2
+        dx_bars: -5.5
+        dy_px: 34
+        text: "Short $79.50"
+      - type: callout
+        bar: 32
+        price: 75.1
+        dx_bars: 1.0
+        dy_px: -50
+        anchor: middle
+        text: "Lower Stop $75.10"
+      - type: hline
+        price: 60.00
+        start_bar: 25
+        end_bar: 38
+        style: dashed
+        label: "Swing Rule Target $60.00 (Cover Half)"
+        label_pos: left
+        label_dy: -6
+    volume:
+      enabled: true
+      height: 100
+      unit: millions
+      adv_period: 10
+      bar_highlights:
+        - bar: 25
+          style: bold

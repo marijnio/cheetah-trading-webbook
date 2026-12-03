@@ -87,6 +87,11 @@ Think like a wholesale grocer. **Strong Holders** accumulate stock quietly from 
 
     **Daily/Weekly Rule:** Never buy a red Stopping Volume bar while it closes at lows. Wait for a **low-volume Test** (volume < prior 2 bars, mid/high close) plus **next-bar up confirmation**.
 
+<figure class="ctp-chart" markdown>
+  ![CREST Stopping Volume and Low-Volume Test](../assets/charts/ch03_vsa_stopping_volume_test.svg){ loading=lazy }
+  <figcaption><strong>Figure 3.1 — Stopping Volume &amp; Testing Supply:</strong> Day 1 prints 6.0M shares (2x ADV) closing upper third at \$40.20; Day 4 probes to \$39.60 on 1.4M shares (below the prior two bars) before Day 5 launches higher above an odd-number \$39.37 stop. Click to expand.</figcaption>
+</figure>
+
 Use this **VSA Bar-Reading Matrix** to decode the eight core signals:
 
 | VSA Signal | Spread | Volume vs. Prior 2–30 Bars | Close | Background Context | Next-Bar Confirmation |
@@ -117,6 +122,11 @@ If a fund accumulates a stock for seven straight days, fixed daily volume bars l
     4. **Bearish Flip:** The next down-wave drops to \$56.50 on **22M shares** (>2x prior pullbacks), confirming sellers seized control.
 
     **Daily/Weekly Rule:** Hold while up-waves expand and pullbacks shrink. Trim or tighten stops after **3–4 pushes show SOT** followed by a heavy counter-wave.
+
+<figure class="ctp-chart" markdown>
+  ![BOLT Weis Wave Harmony and Shortening of the Thrust](../assets/charts/ch03_weis_wave_sot.svg){ loading=lazy }
+  <figcaption><strong>Figure 3.2 — Weis Wave Harmony &amp; Shortening of the Thrust (SOT):</strong> Cumulative swing volume reveals shrinking thrust distance (+\$6.00 → +\$3.00 → +\$1.20) on fading upward volume before a heavy bearish counter-wave flips control. Click to expand.</figcaption>
+</figure>
 
 Key Weis Wave & Villahermosa signals on daily stock charts:
 1. **Impulse / Pullback Harmony:** Strong `SOSbar` breakouts print the largest up-wave in weeks, followed by shrinking pullback waves.

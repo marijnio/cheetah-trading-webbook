@@ -1,0 +1,118 @@
+id: ch09_r_multiple_trade_map
+title: "VRTX Corp. (VRTX) — Mapping Initial Risk ($1R) to a +3R Payoff"
+stat_badge: "1R = $2.00/sh ($100 Risk) → Exit $46.00 (+3R)"
+caption: "Every trade starts by measuring 1R ($40.00 entry minus $38.00 structural stop = $2.00/share), then benchmarking reward in R-multiples (+1R, +2R, +3R)."
+layout: single
+width: 920
+
+panels:
+  - symbol: VRTX
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 35.5
+    y_max: 48.0
+    price_height: 330
+    data:
+      source: synthetic
+      seed: 9901
+      start_date: "2024-03-04"
+      freq: daily
+      warmup_bars: 55
+      start_price: 36.8
+      segments:
+        - type: contraction
+          bars: 18
+          high_price: 40.0
+          low_price: 37.6
+          end_price: 39.8
+          trough_at: 0.45
+          vol_start: 1100000
+          vol_end: 520000
+        - type: bar
+          open: 40.0
+          high: 41.1
+          low: 39.8
+          close: 40.9
+          volume: 1950000
+        - type: trend
+          bars: 14
+          target_price: 46.2
+          volatility: 0.011
+          wave_amp: 0.008
+          vol_base: 1300000
+          vol_end: 1550000
+    overlays:
+      - type: sma
+        period: 50
+        label: "SMA(50)"
+        tone: secondary
+        width: 1.5
+    bar_highlights:
+      - bar: 18
+        style: bold
+    annotations:
+      - type: zone
+        low_price: 38.0
+        high_price: 40.0
+        start_bar: 16
+        end_bar: 32
+        label: "1R Risk Zone ($2.00/sh)"
+        align: left
+      - type: hline
+        price: 38.00
+        start_bar: 14
+        end_bar: 32
+        style: dashed
+        label: "Stop $38.00 (-1R)"
+        label_pos: right
+        label_dy: 12
+      - type: hline
+        price: 40.00
+        start_bar: 0
+        end_bar: 32
+        style: dashed
+        label: "Entry $40.00 (50 Shares)"
+        label_pos: left
+        label_dy: -6
+      - type: hline
+        price: 42.00
+        start_bar: 18
+        end_bar: 32
+        style: dotted
+        tone: secondary
+        label: "+1R ($42.00)"
+        label_pos: right
+        label_dy: -5
+      - type: hline
+        price: 44.00
+        start_bar: 18
+        end_bar: 32
+        style: dotted
+        tone: secondary
+        label: "+2R ($44.00)"
+        label_pos: right
+        label_dy: -5
+      - type: hline
+        price: 46.00
+        start_bar: 18
+        end_bar: 32
+        style: dashed
+        label: "+3R Target ($46.00 = +$300)"
+        label_pos: left
+        label_dy: -6
+      - type: callout
+        bar: 18
+        price: 41.1
+        dx_bars: -4.5
+        dy_px: -26
+        text: "Buy 50 sh @ $40.00"
+    volume:
+      enabled: true
+      height: 100
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 18
+          style: bold

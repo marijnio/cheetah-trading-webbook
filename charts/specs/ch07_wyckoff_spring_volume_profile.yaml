@@ -1,0 +1,173 @@
+id: ch07_wyckoff_spring_volume_profile
+title: "METL Corp. (METL) — Wyckoff Accumulation & Volume Profile"
+stat_badge: "Spring + ST + SOSbar + BUEC"
+caption: "Docked Volume Profile maps the 70% Value Area ($45–$52 box), VPOC magnet, and LVN air pocket shielding the stop beneath the SOSbar."
+layout: single
+width: 920
+
+panels:
+  - symbol: METL
+    timeframe: Daily
+    bar_style: hlc
+    scale: linear
+    y_axis_label: "Price ($)"
+    y_min: 42.0
+    y_max: 60.5
+    price_height: 345
+    data:
+      source: synthetic
+      seed: 404
+      start_date: "2024-04-01"
+      freq: daily
+      warmup_bars: 50
+      start_price: 54.0
+      segments:
+        - type: trend
+          bars: 9
+          target_price: 46.2
+          volatility: 0.018
+          vol_base: 1100000
+          vol_end: 1500000
+        - type: bar
+          open: 46.0
+          high: 46.6
+          low: 44.6
+          close: 45.3
+          volume: 2450000
+        - type: trend
+          bars: 8
+          target_price: 51.8
+          volatility: 0.018
+          vol_base: 1300000
+          vol_end: 1050000
+        - type: pullback_rally
+          bars: 12
+          low_price: 45.4
+          end_price: 49.5
+          turn_at: 0.55
+          vol_pullback: 780000
+          vol_rally: 920000
+        - type: range_box
+          bars: 30
+          low_price: 45.2
+          high_price: 51.8
+          end_price: 46.1
+          volatility: 0.017
+          vol_base: 880000
+          vol_end: 690000
+        - type: bar
+          open: 45.9
+          high: 46.1
+          low: 43.8
+          close: 45.4
+          volume: 2200000
+        - type: pullback_rally
+          bars: 4
+          low_price: 44.6
+          end_price: 45.2
+          turn_at: 0.70
+          vol_pullback: 520000
+          vol_rally: 580000
+        - type: bar
+          open: 45.1
+          high: 47.4
+          low: 44.9
+          close: 47.1
+          volume: 1850000
+        - type: trend
+          bars: 6
+          target_price: 52.2
+          volatility: 0.015
+          vol_base: 1350000
+          vol_end: 1950000
+        - type: pullback_rally
+          bars: 14
+          low_price: 51.9
+          end_price: 58.6
+          turn_at: 0.35
+          vol_pullback: 650000
+          vol_rally: 1650000
+    overlays:
+      - type: volume_profile
+        start_bar: 8
+        end_bar: 72
+        bins: 26
+        dock: left
+        max_width_pct: 0.21
+        show_levels: true
+    bar_highlights:
+      - bar: 60
+        style: bold
+      - bar: 65
+        style: bold
+    annotations:
+      - type: hline
+        price: 52.00
+        start_bar: 17
+        end_bar: 84
+        style: dashed
+        tone: primary
+        label: "Creek (VAH) $52.00"
+        label_pos: left
+        label_dy: -5
+      - type: hline
+        price: 45.00
+        start_bar: 9
+        end_bar: 70
+        style: dashed
+        tone: primary
+        label: "Support (VAL) $45.00"
+        label_pos: left
+        label_dy: 12
+      - type: hline
+        price: 44.30
+        start_bar: 63
+        end_bar: 76
+        style: dotted
+        tone: secondary
+        label: "Stop $44.30 (LVN Shield)"
+        label_pos: right
+        label_dy: 11
+      - type: event_tag
+        bar: 9
+        pos: below
+        label: "SC"
+      - type: event_tag
+        bar: 17
+        pos: above
+        label: "AR"
+      - type: event_tag
+        bar: 25
+        pos: below
+        label: "ST"
+      - type: event_tag
+        bar: 60
+        pos: below
+        label: "Spring"
+      - type: event_tag
+        bar: 64
+        pos: above
+        dy: -2
+        label: "ST"
+      - type: callout
+        bar: 65
+        price: 46.8
+        dx_bars: 7.0
+        dy_px: 18
+        anchor: start
+        text: "SOSbar\nBuy Stop $47.20"
+      - type: event_tag
+        bar: 74
+        price: 52.4
+        pos: above
+        label: "BUEC"
+    volume:
+      enabled: true
+      height: 105
+      unit: millions
+      adv_period: 20
+      bar_highlights:
+        - bar: 60
+          style: bold
+        - bar: 65
+          style: bold

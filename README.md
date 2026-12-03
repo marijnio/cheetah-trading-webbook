@@ -8,12 +8,6 @@
   <a href="https://marijnio.github.io/cheetah-trading-webbook/">
     <img src="https://img.shields.io/badge/Read_the_Web_Book-Live_on_GitHub_Pages-C8841E?style=for-the-badge&labelColor=141210" alt="Read the Live Web Book" />
   </a>
-  <a href="https://github.com/marijnio/cheetah-trading-webbook/actions/workflows/deploy-pages.yml">
-    <img src="https://github.com/marijnio/cheetah-trading-webbook/actions/workflows/deploy-pages.yml/badge.svg" alt="Deploy MkDocs to GitHub Pages" />
-  </a>
-  <img src="https://img.shields.io/badge/Chapters-12_Across_5_Parts-141210?style=flat-square&labelColor=C8841E" alt="12 Chapters Across 5 Parts" />
-  <img src="https://img.shields.io/badge/Foundational_Books-14_Synthesized-141210?style=flat-square&labelColor=C8841E" alt="14 Foundational Books" />
-  <img src="https://img.shields.io/badge/Hover_Glossary-63_Tooltips-141210?style=flat-square&labelColor=C8841E" alt="63 Hover Tooltips" />
 </p>
 
 A cheetah never wastes energy chasing every target on the savanna. It waits patiently in stillness, stalks only the highest-probability quarry, strikes explosively when the odds tilt cleanly in its favor, and aborts the chase immediately if it misses.

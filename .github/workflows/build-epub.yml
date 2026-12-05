@@ -1,0 +1,43 @@
+name: Build EPUB
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "docs/**"
+      - "mkdocs.yml"
+      - "scripts/epubgen/**"
+      - "requirements-epub.txt"
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "mkdocs.yml"
+      - "scripts/epubgen/**"
+      - "requirements-epub.txt"
+
+jobs:
+  epub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements-epub.txt
+
+      - name: Install system fonts and Cairo
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation libcairo2
+
+      - run: pip install -r requirements-epub.txt
+
+      - name: Build EPUB
+        run: python -m scripts.epubgen
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cheetah-trading-playbook-epub
+          path: build/cheetah-trading-playbook.epub

@@ -94,3 +94,16 @@ Then open `http://127.0.0.1:8000/cheetah-trading-webbook/` in your browser. Ever
 > **Financial Disclaimer:** *This content is for educational and informational purposes only and does not constitute financial or investment advice.*
 
 This repository contains **only original synthesis** governed by [STYLE_GUIDE.md](STYLE_GUIDE.md). Raw source files (`sources/`), extracted text (`extracted/`), and research briefs (`briefs/`) are strictly excluded via [.gitignore](.gitignore) and are never committed or published.
+
+---
+
+## Read on an e-reader (EPUB)
+
+Build an EPUB tuned for e-ink screens (Kobo, etc.):
+
+```bash
+pip install -r requirements-epub.txt   # also needs the Liberation fonts + Cairo (Debian/Ubuntu: fonts-liberation libcairo2)
+python -m scripts.epubgen              # -> build/cheetah-trading-playbook.epub
+```
+
+Copy the file to your Kobo over USB (or use Dropbox/Pocket sync). Charts are re-rendered as high-contrast grayscale PNGs with larger labels, Mermaid diagrams become static images, and formulas are plain text. The **Build EPUB** GitHub Action also uploads the file as a workflow artifact.

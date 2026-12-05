@@ -28,3 +28,6 @@ charts/gallery.html
 # OS / Editor files
 .DS_Store
 Thumbs.db
+
+# E-book (EPUB) build
+build/
